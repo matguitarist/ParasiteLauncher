@@ -1,0 +1,97 @@
+# Stories
+
+## M1 Play both games (0.1.0)
+
+### S-001 Add my discs
+As the player, I drop or choose my disc images and see which game and disc each one is.
+Screens: discs, discs-missing, discs-failed
+Acceptance:
+- [unit] Each disc of both games is recognized from its files, on either game's page.
+- [unit] An archive, a CUE without its BIN, another game, an unsupported region and a damaged image each say why.
+- [live] A real image of each disc is recognized.
+Status: built, real discs not tried yet
+
+### S-002 Install a port
+As the player, I install the newest release of a game in one click.
+Screens: install, install-failed
+Depends: S-001
+Acceptance:
+- [unit] The game's zip is chosen, never the Save Editor or the Translator.
+- [unit] A zip without the game, or with a bad signature, installs nothing.
+- [live] Both current releases download, match their checksum and unpack.
+Status: done
+
+### S-003 Play, stop, see my play time
+As the player, I press Play and the game starts in my profile with my discs.
+Screens: pe1, pe2
+Depends: S-002
+Acceptance:
+- [unit] Each game gets its own arguments and its profile's folders.
+- [self] Missing game files or discs say what to do.
+- [manual] Each game starts, saves in its profile, and Stop ends it.
+Status: built, games not started from the launcher yet
+
+### S-004 Update without losing anything
+As the player, I update a game and my saves are backed up first.
+Screens: pe2
+Acceptance:
+- [unit] A backup holds saves only and restores them.
+- [manual] An update keeps settings and saves.
+Status: built
+
+### S-005 Keep playthroughs apart
+As the player, I add, rename, duplicate and delete profiles of both games.
+Screens: profiles
+Acceptance:
+- [self] A copy belongs to the same game; deleting can keep the saves.
+Status: done
+
+### S-006 Change settings before playing
+As the player, I pick a profile in Settings and change its picture and sound.
+Screens: settings-display, settings-gameplay
+Acceptance:
+- [unit] Only the changed keys of the game's file change.
+- [manual] The game starts with what Settings shows.
+Status: built
+
+### S-007 Mods and translations for the first game
+As the player, I turn on the built-in mods and add a translation.
+Screens: mods
+Acceptance:
+- [unit] The switch and a .pelang file land where the game reads them.
+- [manual] The game offers the translation.
+Status: built
+
+### S-012 Use CHD images
+As the player, I add CHD images of either game and play from them.
+Screens: discs-unpacking
+Depends: S-001
+Acceptance:
+- [unit] Each disc is recognized inside its CHD; a damaged or unsuitable CHD says why.
+- [unit] For the second game, the unpacked copy matches the original BIN, with every codec chdman uses for CDs.
+- [manual] Each game starts from a CHD.
+Status: built
+
+## M2 Comfort (0.2.0)
+
+### S-008 Open the Save Editor
+As the player, I open the port's own Save Editor on my profile's memory cards.
+Status: todo
+
+### S-009 Download HD backgrounds from the launcher
+As the player, I get the HD packs without starting the game, once for all profiles.
+Status: todo
+
+### S-010 Import saves from an emulator
+As the player, I bring a memory card from DuckStation into a profile.
+Status: todo
+
+### S-011 Remove old versions
+As the player, I get back the space of releases no profile uses.
+Status: todo
+
+## Later
+- RetroAchievements (AchievementsKit) if a port supports them.
+
+## Dropped
+- Building the ports on this Mac: their releases are signed and notarized.

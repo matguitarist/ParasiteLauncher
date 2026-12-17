@@ -1,0 +1,2526 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ %@ is available" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ %2$@ est disponible"
+          }
+        }
+      }
+    },
+    "%@ Help" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aide %@"
+          }
+        }
+      }
+    },
+    "%@ isn't a .pelang translation. Unpack it first if it's an archive." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ n’est pas une traduction .pelang. Si c’est une archive, décompressez-la d’abord."
+          }
+        }
+      }
+    },
+    "%@ needs the North American release." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ demande la version nord-américaine."
+          }
+        }
+      }
+    },
+    "%@ of %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ sur %@"
+          }
+        }
+      }
+    },
+    "%@ on GitHub" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ sur GitHub"
+          }
+        }
+      }
+    },
+    "%@ Port on GitHub" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portage de %@ sur GitHub"
+          }
+        }
+      }
+    },
+    "%@: not installed yet" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ : pas encore installé"
+          }
+        }
+      }
+    },
+    "1 left" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 restant"
+          }
+        }
+      }
+    },
+    "1× (original)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1× (d’origine)"
+          }
+        }
+      }
+    },
+    "A native port by %@, still in beta, that plays from your own disc images." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un portage natif de %@, encore en bêta, qui se joue avec vos propres images disque."
+          }
+        }
+      }
+    },
+    "A native port by %@, still in early development, that plays from your own disc images." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un portage natif de %@, encore au début de son développement, qui se joue avec vos propres images disque."
+          }
+        }
+      }
+    },
+    "A safety backup of your current saves will be made first." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une copie de sécurité de vos sauvegardes actuelles sera créée avant."
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos"
+          }
+        }
+      }
+    },
+    "About %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos de %@"
+          }
+        }
+      }
+    },
+    "Accent color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur d’accentuation"
+          }
+        }
+      }
+    },
+    "Add a .pelang file" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un fichier .pelang"
+          }
+        }
+      }
+    },
+    "Add a profile with its own saves and settings" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un profil avec ses propres sauvegardes et réglages"
+          }
+        }
+      }
+    },
+    "Add Task" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter"
+          }
+        }
+      }
+    },
+    "Add…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter…"
+          }
+        }
+      }
+    },
+    "All Releases" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les versions"
+          }
+        }
+      }
+    },
+    "Another game is running" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un autre jeu est en cours"
+          }
+        }
+      }
+    },
+    "Antialiasing" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anticrénelage"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apparence"
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatique"
+          }
+        }
+      }
+    },
+    "Back Up Now" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarder maintenant"
+          }
+        }
+      }
+    },
+    "Back Up Saves" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarder les parties"
+          }
+        }
+      }
+    },
+    "Back up saves automatically before playing" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarder automatiquement les parties avant de jouer"
+          }
+        }
+      }
+    },
+    "Back up this profile's memory cards and quick saves, or restore an earlier backup." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardez les cartes mémoire et les sauvegardes rapides de ce profil, ou restaurez une copie précédente."
+          }
+        }
+      }
+    },
+    "Backups" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes"
+          }
+        }
+      }
+    },
+    "Both discs are ready" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les deux disques sont prêts"
+          }
+        }
+      }
+    },
+    "Both discs, North American or Japanese: CUE with its BIN, or CHD." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les deux disques, nord-américains ou japonais : CUE avec son BIN, ou CHD."
+          }
+        }
+      }
+    },
+    "Both games can download HD backgrounds themselves. While playing, press Esc, then Mods." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les deux jeux peuvent télécharger eux-mêmes des décors HD. En jeu, appuyez sur Échap, puis ouvrez Mods."
+          }
+        }
+      }
+    },
+    "Both North American discs: CUE with its BIN, or CHD." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les deux disques nord-américains : CUE avec son BIN, ou CHD."
+          }
+        }
+      }
+    },
+    "Box art, logos, fan art and manuals from your emulation media folder (~/Emulation/Media/psx). Read in place, never copied." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jaquettes, logos, illustrations et manuels de votre dossier de médias d’émulation (~/Emulation/Media/psx). Lus sur place, jamais copiés."
+          }
+        }
+      }
+    },
+    "Built on" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Construit avec"
+          }
+        }
+      }
+    },
+    "Built-in mods" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mods intégrés"
+          }
+        }
+      }
+    },
+    "Calculating…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calcul en cours…"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        }
+      }
+    },
+    "Check for Game Updates" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher des mises à jour des jeux"
+          }
+        }
+      }
+    },
+    "Check for updates automatically" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher les mises à jour automatiquement"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher des mises à jour…"
+          }
+        }
+      }
+    },
+    "Check Now" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher maintenant"
+          }
+        }
+      }
+    },
+    "Checking GitHub…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérification sur GitHub…"
+          }
+        }
+      }
+    },
+    "Checking your disc…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérification de votre disque…"
+          }
+        }
+      }
+    },
+    "Choose a folder outside the current data folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez un dossier en dehors du dossier de données actuel."
+          }
+        }
+      }
+    },
+    "Choose Discs…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir les disques…"
+          }
+        }
+      }
+    },
+    "Choose the fast-forward button in the game: press Esc, then Controls." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez le bouton d’avance rapide dans le jeu : appuyez sur Échap, puis ouvrez Controls."
+          }
+        }
+      }
+    },
+    "Choose the game's discs to play." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez les disques du jeu pour jouer."
+          }
+        }
+      }
+    },
+    "Choose your disc images" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir vos images disque"
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir…"
+          }
+        }
+      }
+    },
+    "Community translations, as .pelang files. The game asks which one to use the first time, then F1 changes it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traductions de la communauté, en fichiers .pelang. Le jeu demande laquelle utiliser la première fois, puis F1 permet d’en changer."
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuer"
+          }
+        }
+      }
+    },
+    "Controls" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commandes"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie"
+          }
+        }
+      }
+    },
+    "Costumes, quick saves and other extras that come with the port. Choose them in the game with F1." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Costumes, sauvegardes rapides et autres suppléments fournis avec le portage. Choisissez-les dans le jeu avec F1."
+          }
+        }
+      }
+    },
+    "Data Folder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dossier de données"
+          }
+        }
+      }
+    },
+    "Delete…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer…"
+          }
+        }
+      }
+    },
+    "Disc %lld" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disque %lld"
+          }
+        }
+      }
+    },
+    "Disc %lld is from another region. Both discs must be from the same release; remove it in Settings first." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le disque %lld vient d’une autre région. Les deux disques doivent être de la même version ; retirez-le d’abord dans les réglages."
+          }
+        }
+      }
+    },
+    "Disc %lld is ready" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le disque %lld est prêt"
+          }
+        }
+      }
+    },
+    "Disc %lld isn't added yet. The story needs both." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le disque %lld n’est pas encore ajouté. L’histoire demande les deux."
+          }
+        }
+      }
+    },
+    "Disc %lld isn't where it was (%@). Connect its disk, or choose it again." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le disque %1$lld n’est plus à sa place (%2$@). Branchez le volume où il se trouve, ou choisissez-le de nouveau."
+          }
+        }
+      }
+    },
+    "Display" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affichage"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminé"
+          }
+        }
+      }
+    },
+    "Downloading %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Téléchargement de %@"
+          }
+        }
+      }
+    },
+    "Draws extra frames between the game's own." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoute des images entre celles du jeu."
+          }
+        }
+      }
+    },
+    "Drop your disc images here, or choose them." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déposez vos images disque ici, ou choisissez-les."
+          }
+        }
+      }
+    },
+    "Duplicate" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dupliquer"
+          }
+        }
+      }
+    },
+    "Enhancements" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Améliorations"
+          }
+        }
+      }
+    },
+    "Fast-forward button" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bouton d’avance rapide"
+          }
+        }
+      }
+    },
+    "Fast-forward speed" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vitesse d’avance rapide"
+          }
+        }
+      }
+    },
+    "Find Translations" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trouver des traductions"
+          }
+        }
+      }
+    },
+    "Focus" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concentration"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dossier"
+          }
+        }
+      }
+    },
+    "Follows the camera" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suit la caméra"
+          }
+        }
+      }
+    },
+    "Forget this disc. The file stays." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oublier ce disque. Le fichier reste en place."
+          }
+        }
+      }
+    },
+    "Found automatically" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trouvé automatiquement"
+          }
+        }
+      }
+    },
+    "From the port's own releases, by %@." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depuis les versions officielles du portage, par %@."
+          }
+        }
+      }
+    },
+    "Fullscreen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plein écran"
+          }
+        }
+      }
+    },
+    "Game" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeu"
+          }
+        }
+      }
+    },
+    "Game Art" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Images des jeux"
+          }
+        }
+      }
+    },
+    "Gameplay" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeu"
+          }
+        }
+      }
+    },
+    "Games" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeux"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Général"
+          }
+        }
+      }
+    },
+    "GitHub returned an unexpected response." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub a renvoyé une réponse inattendue."
+          }
+        }
+      }
+    },
+    "GitHub returned HTTP %lld. Try again in a few minutes." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub a renvoyé le code HTTP %lld. Réessayez dans quelques minutes."
+          }
+        }
+      }
+    },
+    "HD backgrounds" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Décors HD"
+          }
+        }
+      }
+    },
+    "HD Backgrounds" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Décors HD"
+          }
+        }
+      }
+    },
+    "Hold" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maintenir"
+          }
+        }
+      }
+    },
+    "Inbox" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réception"
+          }
+        }
+      }
+    },
+    "Install %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installer %@"
+          }
+        }
+      }
+    },
+    "Install a game first: its settings show here." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installez d’abord un jeu : ses réglages s’affichent ici."
+          }
+        }
+      }
+    },
+    "Install a game from its page." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installez un jeu depuis sa page."
+          }
+        }
+      }
+    },
+    "Install Again" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinstaller"
+          }
+        }
+      }
+    },
+    "Install Failed" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Échec de l’installation"
+          }
+        }
+      }
+    },
+    "Install Parasite Eve to use its mods and translations." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installez Parasite Eve pour utiliser ses mods et ses traductions."
+          }
+        }
+      }
+    },
+    "Installing %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installation de %@"
+          }
+        }
+      }
+    },
+    "It quit with code %d." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il s’est arrêté avec le code %d."
+          }
+        }
+      }
+    },
+    "its folder can't be written." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "son dossier ne peut pas être modifié."
+          }
+        }
+      }
+    },
+    "Japan" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Japon"
+          }
+        }
+      }
+    },
+    "Keep Playing" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuer à jouer"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langue"
+          }
+        }
+      }
+    },
+    "Last played %@ · %@ in total" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joué %@ · %@ au total"
+          }
+        }
+      }
+    },
+    "Latest: %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dernière version : %@"
+          }
+        }
+      }
+    },
+    "Launcher Updates" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mises à jour du lanceur"
+          }
+        }
+      }
+    },
+    "less than a minute" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "moins d’une minute"
+          }
+        }
+      }
+    },
+    "Location" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emplacement"
+          }
+        }
+      }
+    },
+    "Log" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Journal"
+          }
+        }
+      }
+    },
+    "Looking for the newest Mac version of the port." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherche de la dernière version Mac du portage."
+          }
+        }
+      }
+    },
+    "Looks once a day for a new version on GitHub." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cherche une nouvelle version sur GitHub une fois par jour."
+          }
+        }
+      }
+    },
+    "Looks once a day for a new version on GitHub. Last checked %@." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cherche une nouvelle version sur GitHub une fois par jour. Dernière recherche %@."
+          }
+        }
+      }
+    },
+    "Manual" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuel"
+          }
+        }
+      }
+    },
+    "Missing" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introuvable"
+          }
+        }
+      }
+    },
+    "Mods" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mods"
+          }
+        }
+      }
+    },
+    "Move profiles, saves and logs to another folder, such as an external drive" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer les profils, sauvegardes et journaux vers un autre dossier, comme un disque externe"
+          }
+        }
+      }
+    },
+    "Move this translation to the Trash" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placer cette traduction dans la corbeille"
+          }
+        }
+      }
+    },
+    "Move…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer…"
+          }
+        }
+      }
+    },
+    "Movement" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacement"
+          }
+        }
+      }
+    },
+    "Moving the data folder…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacement du dossier de données…"
+          }
+        }
+      }
+    },
+    "Native port by %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portage natif de %@"
+          }
+        }
+      }
+    },
+    "Never" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jamais"
+          }
+        }
+      }
+    },
+    "Never played" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jamais joué"
+          }
+        }
+      }
+    },
+    "New Profile" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveau profil"
+          }
+        }
+      }
+    },
+    "No Activity Yet" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune activité"
+          }
+        }
+      }
+    },
+    "No backups yet." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune sauvegarde pour l’instant."
+          }
+        }
+      }
+    },
+    "No disc added yet." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun disque ajouté pour l’instant."
+          }
+        }
+      }
+    },
+    "No Mods Yet" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun mod pour l’instant"
+          }
+        }
+      }
+    },
+    "No translation added." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune traduction ajoutée."
+          }
+        }
+      }
+    },
+    "North America" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amérique du Nord"
+          }
+        }
+      }
+    },
+    "Not added" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non ajouté"
+          }
+        }
+      }
+    },
+    "Not checked yet" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore vérifié"
+          }
+        }
+      }
+    },
+    "Not enough space to unpack this disc: it needs %@." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas assez d’espace pour décompresser ce disque : il faut %@."
+          }
+        }
+      }
+    },
+    "Not enough space: the data needs %@, the disk has %@ free." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas assez d’espace : les données occupent %@, le disque n’a que %@ de libre."
+          }
+        }
+      }
+    },
+    "Not installed yet" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore installé"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désactivé"
+          }
+        }
+      }
+    },
+    "On" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activée"
+          }
+        }
+      }
+    },
+    "Once downloaded in the game: press Esc, then Mods. Needs 2× detail or more." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une fois téléchargés dans le jeu : appuyez sur Échap, puis ouvrez Mods. Demande un détail de 2× ou plus."
+          }
+        }
+      }
+    },
+    "Open the game's manual from your media folder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le manuel du jeu depuis votre dossier de médias"
+          }
+        }
+      }
+    },
+    "Original" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "D’origine"
+          }
+        }
+      }
+    },
+    "Parasite Launcher" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parasite Launcher"
+          }
+        }
+      }
+    },
+    "Parasite Launcher ships no game files. Unofficial: not affiliated with Square Enix or the ports' authors." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parasite Launcher ne contient aucun fichier de jeu. Non officiel : sans lien avec Square Enix ni avec les auteurs des portages."
+          }
+        }
+      }
+    },
+    "PE Decomp" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PE Decomp"
+          }
+        }
+      }
+    },
+    "PE2 Decomp" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PE2 Decomp"
+          }
+        }
+      }
+    },
+    "Picture" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image"
+          }
+        }
+      }
+    },
+    "Picture detail" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Détail de l’image"
+          }
+        }
+      }
+    },
+    "Play" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jouer"
+          }
+        }
+      }
+    },
+    "Play %@ on This Mac" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jouer à %@ sur ce Mac"
+          }
+        }
+      }
+    },
+    "Playing for %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En jeu depuis %@"
+          }
+        }
+      }
+    },
+    "Playing…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En cours…"
+          }
+        }
+      }
+    },
+    "Press once" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appuyer une fois"
+          }
+        }
+      }
+    },
+    "Preview of the accent color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu de la couleur d’accentuation"
+          }
+        }
+      }
+    },
+    "Profile" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil"
+          }
+        }
+      }
+    },
+    "Profiles" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profils"
+          }
+        }
+      }
+    },
+    "Progress since your last save is lost." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La progression depuis votre dernière sauvegarde sera perdue."
+          }
+        }
+      }
+    },
+    "PsyZ" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PsyZ"
+          }
+        }
+      }
+    },
+    "Quit the game to change its settings here." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quittez le jeu pour changer ses réglages ici."
+          }
+        }
+      }
+    },
+    "Quit the game to move the data folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quittez le jeu pour déplacer le dossier de données."
+          }
+        }
+      }
+    },
+    "Read what the game wrote before it stopped" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire ce que le jeu a écrit avant de s’arrêter"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer"
+          }
+        }
+      }
+    },
+    "Removes the wobble of PlayStation polygons and textures." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprime le tremblement des polygones et des textures de la PlayStation."
+          }
+        }
+      }
+    },
+    "Rename…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renommer…"
+          }
+        }
+      }
+    },
+    "Report a Problem" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signaler un problème"
+          }
+        }
+      }
+    },
+    "Report a Problem…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signaler un problème…"
+          }
+        }
+      }
+    },
+    "Restart Now" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redémarrer maintenant"
+          }
+        }
+      }
+    },
+    "Restore" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurer"
+          }
+        }
+      }
+    },
+    "Restore this backup?" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurer cette sauvegarde ?"
+          }
+        }
+      }
+    },
+    "Restored backup." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarde restaurée."
+          }
+        }
+      }
+    },
+    "Reveal in Finder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher dans le Finder"
+          }
+        }
+      }
+    },
+    "Save the log and settings to a zip on your Desktop, without game files" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer le journal et les réglages dans un zip sur le Bureau, sans fichiers du jeu"
+          }
+        }
+      }
+    },
+    "Saved backup: %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarde créée : %@"
+          }
+        }
+      }
+    },
+    "Saves" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes"
+          }
+        }
+      }
+    },
+    "Saves — %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes — %@"
+          }
+        }
+      }
+    },
+    "Saves are always backed up before a game is updated." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les parties sont toujours sauvegardées avant la mise à jour d’un jeu."
+          }
+        }
+      }
+    },
+    "Saves, settings and mods stay." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les sauvegardes, réglages et mods sont conservés."
+          }
+        }
+      }
+    },
+    "Saves…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes…"
+          }
+        }
+      }
+    },
+    "Set keys and buttons in the game: press Esc, then Controls." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglez les touches et les boutons dans le jeu : appuyez sur Échap, puis ouvrez Controls."
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher dans le Finder"
+          }
+        }
+      }
+    },
+    "Show Log" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher le journal"
+          }
+        }
+      }
+    },
+    "Show my game art" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher les images de mes jeux"
+          }
+        }
+      }
+    },
+    "Show the data folder in Finder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher le dossier de données dans le Finder"
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille"
+          }
+        }
+      }
+    },
+    "Smooth lighting" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Éclairage doux"
+          }
+        }
+      }
+    },
+    "Smooth model textures" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textures des modèles lissées"
+          }
+        }
+      }
+    },
+    "Smoother motion" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mouvements plus fluides"
+          }
+        }
+      }
+    },
+    "Sound" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son"
+          }
+        }
+      }
+    },
+    "Start %@ (⌘R)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lancer %@ (⌘R)"
+          }
+        }
+      }
+    },
+    "Steady 3D models" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modèles 3D stables"
+          }
+        }
+      }
+    },
+    "Stop" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter"
+          }
+        }
+      }
+    },
+    "Stop the game (⌘.)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter le jeu (⌘.)"
+          }
+        }
+      }
+    },
+    "Stop the game?" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter le jeu ?"
+          }
+        }
+      }
+    },
+    "System (%@)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Système (%@)"
+          }
+        }
+      }
+    },
+    "That folder already has an item named “%@”. Choose another folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce dossier contient déjà un élément nommé « %@ ». Choisissez un autre dossier."
+          }
+        }
+      }
+    },
+    "The copy doesn't match the original (%@). The old folder is unchanged." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La copie ne correspond pas à l’original (%@). L’ancien dossier n’a pas changé."
+          }
+        }
+      }
+    },
+    "The disk with the data folder isn't connected. Connect it, then reopen Parasite Launcher." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le disque contenant le dossier de données n’est pas connecté. Connectez-le puis rouvrez Parasite Launcher."
+          }
+        }
+      }
+    },
+    "The download didn't match its checksum and was removed. Try again." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le téléchargement ne correspondait pas à sa somme de contrôle et a été supprimé. Réessayez."
+          }
+        }
+      }
+    },
+    "The download doesn't contain %@." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le téléchargement ne contient pas %@."
+          }
+        }
+      }
+    },
+    "The download matched its checksum. Unpacking it and checking its signature." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le téléchargement correspond à sa somme de contrôle. Décompression et vérification de la signature."
+          }
+        }
+      }
+    },
+    "The game left nothing to report." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le jeu n’a rien laissé à signaler."
+          }
+        }
+      }
+    },
+    "The game stopped unexpectedly" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le jeu s’est arrêté de façon inattendue"
+          }
+        }
+      }
+    },
+    "The game's files are missing. Install them again: your saves stay." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les fichiers du jeu sont introuvables. Réinstallez-les : vos sauvegardes sont conservées."
+          }
+        }
+      }
+    },
+    "The game's signature isn't valid, so it wasn't installed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La signature du jeu n’est pas valide : il n’a pas été installé."
+          }
+        }
+      }
+    },
+    "The games, and profiles with their saves, mods and logs. Moving copies them, checks the copy, then deletes the old folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les jeux, et les profils avec leurs sauvegardes, mods et journaux. Le déplacement les copie, vérifie la copie, puis supprime l’ancien dossier."
+          }
+        }
+      }
+    },
+    "The images stay where they are: the game reads them while you play." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les images restent où elles sont : le jeu les lit pendant que vous jouez."
+          }
+        }
+      }
+    },
+    "The latest release doesn't include a Mac version." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La dernière version du portage n’est pas offerte pour Mac."
+          }
+        }
+      }
+    },
+    "The native ports are by %@, built on PsyZ and the games' decompilations." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les portages natifs sont de %@, construits avec PsyZ et les décompilations des jeux."
+          }
+        }
+      }
+    },
+    "The new language applies after a restart." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La nouvelle langue s’applique après un redémarrage."
+          }
+        }
+      }
+    },
+    "The packs are large, and each profile keeps its own." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ces décors prennent beaucoup de place, et chaque profil garde les siens."
+          }
+        }
+      }
+    },
+    "The profile files are removed. Kept saves go to Kept Saves in the data folder with the profile's settings, so you can bring them back later." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les fichiers du profil sont supprimés. Les sauvegardes conservées vont dans Kept Saves avec les réglages du profil."
+          }
+        }
+      }
+    },
+    "The release is missing a SHA-256 checksum, so it can't be verified." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La version n’a pas de somme de contrôle SHA-256 et ne peut pas être vérifiée."
+          }
+        }
+      }
+    },
+    "There are no saves in this profile yet." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce profil n’a encore aucune sauvegarde."
+          }
+        }
+      }
+    },
+    "This CHD can't be used. Make it again from the CUE file and its BIN." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce CHD est inutilisable. Recréez-le à partir du fichier CUE et de son BIN."
+          }
+        }
+      }
+    },
+    "This CUE file doesn't describe a PlayStation disc." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce fichier CUE ne décrit pas un disque PlayStation."
+          }
+        }
+      }
+    },
+    "This CUE file needs “%@” beside it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce fichier CUE a besoin de « %@ » à côté de lui."
+          }
+        }
+      }
+    },
+    "This is a PlayStation disc, but not Parasite Eve or Parasite Eve II." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "C’est un disque PlayStation, mais ni Parasite Eve ni Parasite Eve II."
+          }
+        }
+      }
+    },
+    "This isn't a PlayStation disc image." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce n’est pas une image de disque PlayStation."
+          }
+        }
+      }
+    },
+    "This port can't read ISO images. Use a CUE file with its BIN." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce portage ne lit pas les images ISO. Utilisez un fichier CUE avec son BIN."
+          }
+        }
+      }
+    },
+    "This port starts from Disc 1." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce portage démarre avec le disque 1."
+          }
+        }
+      }
+    },
+    "Translations" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traductions"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réessayer"
+          }
+        }
+      }
+    },
+    "Unable to back up saves." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de sauvegarder les parties."
+          }
+        }
+      }
+    },
+    "Unable to duplicate %@. %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de dupliquer « %1$@ ». %2$@"
+          }
+        }
+      }
+    },
+    "Unable to keep the saves of %@. Nothing was deleted." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de garder les sauvegardes de « %@ ». Rien n’a été supprimé."
+          }
+        }
+      }
+    },
+    "Unable to move the data. The old folder is unchanged." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de déplacer les données. L’ancien dossier n’a pas changé."
+          }
+        }
+      }
+    },
+    "Unable to reach GitHub. Check your internet connection and try again." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de joindre GitHub. Vérifiez votre connexion Internet et réessayez."
+          }
+        }
+      }
+    },
+    "Unable to read this file. It may be damaged." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lire ce fichier. Il est peut-être endommagé."
+          }
+        }
+      }
+    },
+    "Unable to restore that backup." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de restaurer cette sauvegarde."
+          }
+        }
+      }
+    },
+    "Unable to save the report. There may not be enough space on the disk." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’enregistrer le rapport. Le disque manque peut-être d’espace."
+          }
+        }
+      }
+    },
+    "Unable to save the unpacked disc in the data folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’enregistrer le disque décompressé dans le dossier des données."
+          }
+        }
+      }
+    },
+    "Unable to save these settings." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’enregistrer ces réglages."
+          }
+        }
+      }
+    },
+    "Unable to set up the profile: %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de configurer le profil : %@"
+          }
+        }
+      }
+    },
+    "Unable to start the game: %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lancer le jeu : %@"
+          }
+        }
+      }
+    },
+    "Unpack this archive first, then choose the disc image inside it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Décompressez d’abord cette archive, puis choisissez l’image disque qu’elle contient."
+          }
+        }
+      }
+    },
+    "Unpacking your disc…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Décompression de votre disque…"
+          }
+        }
+      }
+    },
+    "Update" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mettre à jour"
+          }
+        }
+      }
+    },
+    "Update this profile to version %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mettre ce profil à jour vers la version %@"
+          }
+        }
+      }
+    },
+    "Updates" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mises à jour"
+          }
+        }
+      }
+    },
+    "Updates are off in this build." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les mises à jour sont désactivées dans cette version."
+          }
+        }
+      }
+    },
+    "V-Sync" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisation verticale"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@"
+          }
+        }
+      }
+    },
+    "Version %@, native port by %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %1$@, portage natif de %2$@"
+          }
+        }
+      }
+    },
+    "Volume" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume"
+          }
+        }
+      }
+    },
+    "Wait for the install to finish to move the data folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attendez la fin de l’installation pour déplacer le dossier de données."
+          }
+        }
+      }
+    },
+    "What Parasite Launcher does is written here: installs, updates, and each time the game starts or stops." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout ce que fait Parasite Launcher s’inscrit ici : installations, mises à jour, et chaque lancement ou arrêt du jeu."
+          }
+        }
+      }
+    },
+    "What's New" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveautés"
+          }
+        }
+      }
+    },
+    "What's New in %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveautés de %@"
+          }
+        }
+      }
+    },
+    "What’s New in %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveautés de %@"
+          }
+        }
+      }
+    },
+    "What’s New in %@ %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveautés de %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Widescreen (16:9)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écran large (16:9)"
+          }
+        }
+      }
+    },
+    "You can start now and add the other disc later. The story needs both." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous pouvez commencer maintenant et ajouter l’autre disque plus tard. L’histoire demande les deux."
+          }
+        }
+      }
+    },
+    "Your CHD images stay where they are. This game can't read CHD, so the launcher keeps an unpacked copy." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos images CHD restent où elles sont. Ce jeu ne lit pas le CHD, alors le lanceur garde une copie décompressée."
+          }
+        }
+      }
+    },
+    "Your discs and saves were not changed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos disques et vos sauvegardes n’ont pas été modifiés."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,46 @@
+import AppKit
+import AppTestKit
+import ParasiteLauncherKit
+import SwiftUI
+
+enum Snapshot {
+    static func runIfRequested(model: AppModel, openSettings: OpenSettingsAction) {
+        guard let run = SnapshotRun.requested(layoutData: { GridProbes.shared.layoutData(window: $0) }) else { return }
+        Task {
+            await run.start()
+            await run.shootPages(SidebarItem.allCases.map(\.rawValue)) { model.sidebar = SidebarItem(rawValue: $0)! }
+
+            let failed = DiscState.failed(DiscCheck.Problem.binMissing("Parasite Eve II (USA) (Disc 2).bin").message, file: "Parasite Eve II (USA) (Disc 2).cue")
+            let unpacking = DiscState.unpacking("Parasite Eve II (USA) (Disc 2).chd", 0.42)
+            for (name, game, state) in [("discs", Game.parasiteEve, DiscState.idle), ("discs-missing", .parasiteEve2, .idle), ("discs-failed", .parasiteEve2, failed),
+                                        ("discs-unpacking", .parasiteEve2, unpacking)] {
+                await run.shoot(name, settle: .seconds(0.8)) {
+                    model.sidebar = SidebarItem(game)
+                    model.choosingDiscs = game
+                    model.discStates[game] = state
+                }
+            }
+            model.discStates = [:]
+            model.choosingDiscs = nil
+
+            for (name, phase) in [("install", InstallState.Phase.downloading(done: 9_400_000, total: 15_688_176)),
+                                  ("install-failed", .failed(GameRelease.Failure.offline.message))] {
+                await run.shoot(name, settle: .seconds(0.8)) {
+                    model.sidebar = .parasiteEve2
+                    model.install = InstallState(game: .parasiteEve2, version: "0.4.0", phase: phase)
+                }
+            }
+            model.install = nil
+
+            if run.wants("settings") {
+                model.sidebar = .parasiteEve
+                await run.shootSettings(
+                    tabs: SettingsTab.allCases.map(\.rawValue),
+                    open: { openSettings() },
+                    select: { model.settingsTab = SettingsTab(rawValue: $0)! }
+                )
+            }
+            run.finish()
+        }
+    }
+}

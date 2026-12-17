@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- The folded inner membrane of a mitochondrion: one continuous line inside the capsule -->
+  <path fill="none" stroke="#ffffff" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"
+    transform="rotate(-32 512 512)" d="
+    M 290 512
+    C 290 430 372 408 372 480
+    L 372 560
+    C 372 640 465 640 465 560
+    L 465 464
+    C 465 384 558 384 558 464
+    L 558 560
+    C 558 640 651 640 651 560
+    L 651 480
+    C 651 408 734 430 734 512
+  "/>
+</svg>
