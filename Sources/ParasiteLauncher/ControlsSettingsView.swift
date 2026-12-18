@@ -15,16 +15,8 @@ struct ControlsSettingsView: View {
     private var controllers: ControllerMonitor { model.controllers }
 
     var body: some View {
-        ControllersSection(controllers, accent: Palette.accent)
-            .onAppear { controllers.startWatchingPresses() }
-            .onDisappear {
-                listening = nil
-                controllers.stopWatchingPresses()
-            }
-            .onChange(of: listening) { _, action in
-                if action != nil { listenForEscape() } else { stopListeningForEscape() }
-            }
         ProfileSettings { game, $settings in
+            ControllersSection(controllers, accent: Palette.accent)
             switch game {
             case .parasiteEve:
                 ButtonMappingSection(
@@ -71,6 +63,14 @@ struct ControlsSettingsView: View {
                     footer: Text("Parasite Eve II's controller buttons can't be changed yet. Its keys can: press Esc in the game, then Controls.")
                 )
             }
+        }
+        .onAppear { controllers.startWatchingPresses() }
+        .onDisappear {
+            listening = nil
+            controllers.stopWatchingPresses()
+        }
+        .onChange(of: listening) { _, action in
+            if action != nil { listenForEscape() } else { stopListeningForEscape() }
         }
     }
 
