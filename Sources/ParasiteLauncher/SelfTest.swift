@@ -52,6 +52,20 @@ extension SelfTest {
                 await model.play()
                 check("\(game.rawValue) doesn't start without its files", model.running == nil && model.playFailure?.error == .gameMissing)
 
+                if game == .parasiteEve2 {
+                    // A DuckStation card with one save of the game in its first slot.
+                    var card = [UInt8](repeating: 0, count: 0x20000)
+                    card[0] = 0x4D; card[1] = 0x43; card[0x80] = 0x51; card[0x88] = 0xFF; card[0x89] = 0xFF
+                    card.replaceSubrange(0x8A..<0x9E, with: Array("BASLUS-01042Aabcdefg".utf8))
+                    card[0x2000] = 0x53; card[0x2001] = 0x43
+                    let mcd = DataFolder.url.appending(path: "Parasite Eve II.mcd")
+                    try? Data(card).write(to: mcd)
+                    await model.importSaves(from: mcd, into: profile)
+                    check("pe2 save imported from an emulator card",
+                          fm.fileExists(atPath: SaveEditorLaunch.cards(game, profile: profile.folder).appending(path: "BASLUS-01042Aabcdefg").path),
+                          model.backupMessage ?? model.backupError ?? "")
+                }
+
                 let copy = await model.duplicate(profile)
                 check("\(game.rawValue) profile duplicated for the same game", copy?.game == game)
                 model.delete(profile, keepSaves: true)

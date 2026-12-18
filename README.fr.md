@@ -12,7 +12,7 @@ Un lanceur Mac pour **Parasite Eve** et **Parasite Eve II**. Il installe les por
 - Reconnaît vos disques quand vous les déposez, et explique ce qui ne va pas quand l’un d’eux ne convient pas.
 - Télécharge chaque portage depuis ses propres versions GitHub, et vérifie sa somme de contrôle et sa signature.
 - Garde des profils : chacun a ses sauvegardes, ses réglages et ses mods.
-- Sauvegarde vos parties avant chaque mise à jour, et quand vous le demandez, et ouvre l’éditeur de sauvegardes de chaque portage sur les cartes d’un profil.
+- Sauvegarde vos parties avant chaque mise à jour, et quand vous le demandez, importe celles d’émulateurs comme DuckStation, et ouvre l’éditeur de sauvegardes de chaque portage sur les cartes d’un profil.
 - Règle le détail de l’image, l’écran large, le lissage, le volume et plus avant de jouer.
 - Affiche vos manettes et vous laisse choisir les boutons de manette du premier jeu, avec les noms de votre manette.
 - Active les mods intégrés du premier jeu et ajoute des traductions de la communauté.

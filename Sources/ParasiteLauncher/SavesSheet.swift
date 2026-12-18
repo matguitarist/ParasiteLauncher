@@ -1,6 +1,8 @@
 import AppKit
 import ParasiteLauncherKit
+import ProcessKit
 import SwiftUI
+import UniformTypeIdentifiers
 
 extension AppModel {
     func startBackup(_ profile: Profile) {
@@ -36,6 +38,57 @@ extension AppModel {
         }
     }
 
+    /// Brings saves from an emulator's memory card (DuckStation's .mcd, .mcr, .srm, .gme, .mcs) into the profile's first
+    /// card, after a backup. Nothing already on the card is replaced.
+    func importSaves(from file: URL, into profile: Profile) async {
+        guard !isPlaying(profile), !backingUp else { return }
+        backupMessage = nil
+        backupError = nil
+        backingUp = true
+        defer { backingUp = false }
+        let reading = file.startAccessingSecurityScopedResource()
+        defer { if reading { file.stopAccessingSecurityScopedResource() } }
+        await backUpQuietly(profile, label: "before import")
+        switch profile.game {
+        case .parasiteEve:
+            // The game's own import, which knows its cards best.
+            let executable = profile.appBundle.appending(path: "Contents/MacOS/\(profile.game.executableName)")
+            let data = ProfileBuilder.data(in: profile.folder).path
+            do {
+                try ProfileBuilder.prepare(profile.game, profile: profile.folder)
+                let output = try await Shell.run(executable.path, CardImport.firstGameArguments(file: file), in: profile.folder,
+                                                 environment: ["PE_CONFIG_HOME": data, "RECOMPLAUNCHER_DATA": data], timeout: .seconds(60))
+                let said = (output.text + output.errorText).trimmingCharacters(in: .whitespacesAndNewlines)
+                log.post(output.succeeded ? .info : .error, "Import from \(file.lastPathComponent): \(said)", source: "Saves")
+                if output.succeeded {
+                    backupMessage = said.isEmpty ? String(localized: "Imported the saves.") : said
+                } else {
+                    backupError = said.isEmpty ? String(localized: "The game couldn't import that file.") : said
+                }
+            } catch {
+                log.post(.error, "Import from \(file.lastPathComponent) failed: \(error)", source: "Saves")
+                backupError = String(localized: "The game couldn't import that file.")
+            }
+        case .parasiteEve2:
+            let card = SaveEditorLaunch.cards(.parasiteEve2, profile: profile.folder)
+            do {
+                let outcome = try CardImport.importSecondGame(from: file, into: card)
+                log.post(.info, "Imported \(outcome.imported) from \(file.lastPathComponent); already there: \(outcome.alreadyThere); no room: \(outcome.noRoom)", source: "Saves")
+                var parts = [outcome.imported.isEmpty ? String(localized: "No new saves.") : String(localized: "Saves imported: \(outcome.imported.count).")]
+                if !outcome.alreadyThere.isEmpty { parts.append(String(localized: "Already on the card: \(outcome.alreadyThere.count).")) }
+                if !outcome.noRoom.isEmpty { parts.append(String(localized: "Left out, the card is full: \(outcome.noRoom.count).")) }
+                backupMessage = parts.joined(separator: " ")
+            } catch {
+                backupError = switch error {
+                case .unreadable: String(localized: "That file can't be read.")
+                case .notACard: String(localized: "That isn't a memory card or a save file.")
+                case .noSaves: String(localized: "There are no Parasite Eve II saves on it. Only saves of the North American release can be imported.")
+                case .cannotWrite: String(localized: "The profile's folder can't be written.")
+                }
+            }
+        }
+    }
+
     /// A backup made on the way to something else: only the log says so.
     func backUpQuietly(_ profile: Profile, label: String) async {
         let layout = profile.game.saves
@@ -56,13 +109,14 @@ struct SavesSheet: View {
 
     @State private var backups: [SaveBackup.Backup] = []
     @State private var confirmRestore: SaveBackup.Backup?
+    @State private var importing = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             VStack(alignment: .leading, spacing: Space.xs) {
                 Text("Saves — \(profile.name)")
                     .font(.title2.bold())
-                Text("Back up this profile's memory cards and quick saves, or restore an earlier backup.")
+                Text("Back up this profile's memory cards and quick saves, restore an earlier backup, or import saves from an emulator.")
                     .font(.callout)
                     .foregroundStyle(.secondary)
             }
@@ -113,6 +167,9 @@ struct SavesSheet: View {
                     }
                 }
                 .disabled(model.backingUp || model.isPlaying)
+                Button("Import…") { importing = true }
+                    .help("Bring saves from an emulator's memory card, such as DuckStation's. Nothing on this profile's card is replaced.")
+                    .disabled(model.backingUp || model.isPlaying)
                 Spacer()
                 Button("Done") { dismiss() }
                     .keyboardShortcut(.defaultAction)
@@ -121,6 +178,13 @@ struct SavesSheet: View {
         }
         .frame(width: 500, height: 440)
         .onAppear { reload() }
+        .fileImporter(isPresented: $importing, allowedContentTypes: [.data]) { result in
+            guard case .success(let file) = result else { return }
+            Task {
+                await model.importSaves(from: file, into: profile)
+                reload()
+            }
+        }
         .confirmationDialog("Restore this backup?", isPresented: Binding(get: { confirmRestore != nil }, set: { if !$0 { confirmRestore = nil } })) {
             Button("Restore", role: .destructive) {
                 if let item = confirmRestore {

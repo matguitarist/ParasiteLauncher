@@ -16,7 +16,7 @@ Shared rules for how every project is laid out and named:
 - `Sources/ParasiteLauncherKit/` everything about the ports, without SwiftUI. `Game.swift` is the descriptor: what
   differs between the two games starts there. `DiscCheck.swift` (which disc is this), `GameRelease.swift` and
   `UpdateCheck.swift` (GitHub), `ProfileBuilder.swift` (unpack, prepare a profile), `CHDImage.swift` and `UnpackedDisc.swift` (CHD), `GameLaunch.swift`
-  (arguments and environment) and `SaveEditorLaunch.swift`, `GameSettings.swift` (the ports' own settings files), `PadBindings.swift` (the first
+  (arguments and environment) and `SaveEditorLaunch.swift`, `CardImport.swift` (emulator cards), `GameSettings.swift` (the ports' own settings files), `PadBindings.swift` (the first
   game's controller buttons, SDL3 numbers), `LanguagePacks.swift`,
   `SaveLayout+Game.swift`, `GameReport.swift`. Tests in `Tests/ParasiteLauncherKitTests/`.
 - `Vendor/libchdr/` the CHD reader, built as `Cchdr`. `Vendor/README.md` says how to update it.

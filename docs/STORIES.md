@@ -107,7 +107,13 @@ checks); the launcher shares them rather than downloading them itself, so there 
 
 ### S-010 Import saves from an emulator
 As the player, I bring a memory card from DuckStation into a profile.
-Status: todo
+Screens: saves-import
+Acceptance:
+- [unit] The second game's saves are read from .mcd/.mcr/.srm, .gme, .mcs and single save files; nothing on the card
+  is replaced, a taken slot letter moves to a free one, a full card leaves the rest out.
+- [self] A DuckStation card's save lands in the profile's card0.
+- [manual] The first game imports through its own `--card import` (never over a save, undoable) and shows the saves.
+Status: built
 
 ### S-011 Remove old versions
 As the player, I get back the space of releases no profile uses.

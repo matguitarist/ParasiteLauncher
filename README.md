@@ -12,7 +12,7 @@ A Mac launcher for **Parasite Eve** and **Parasite Eve II**. It installs the nat
 - Recognizes your discs when you drop them in, and tells you what's wrong when one doesn't fit.
 - Downloads each port from its own GitHub releases, and checks its checksum and signature.
 - Keeps profiles: each has its own saves, settings and mods.
-- Backs up saves, before every update and whenever you ask, and opens each port's Save Editor on a profile's cards.
+- Backs up saves, before every update and whenever you ask, imports them from emulators such as DuckStation, and opens each port's Save Editor on a profile's cards.
 - Sets picture detail, widescreen, smoothing, volume and more before you play.
 - Shows your controllers, and lets you choose the first game's controller buttons, with your pad's own names.
 - Turns on the first game's built-in mods and adds community translations.

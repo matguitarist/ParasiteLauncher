@@ -211,6 +211,16 @@
         }
       }
     },
+    "Already on the card: %lld." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déjà sur la carte : %lld."
+          }
+        }
+      }
+    },
     "Another game is running" : {
       "localizations" : {
         "fr" : {
@@ -281,12 +291,12 @@
         }
       }
     },
-    "Back up this profile's memory cards and quick saves, or restore an earlier backup." : {
+    "Back up this profile's memory cards and quick saves, restore an earlier backup, or import saves from an emulator." : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sauvegardez les cartes mémoire et les sauvegardes rapides de ce profil, ou restaurez une copie précédente."
+            "value" : "Sauvegardez les cartes mémoire et les sauvegardes rapides de ce profil, restaurez une copie plus ancienne ou importez des sauvegardes d’un émulateur."
           }
         }
       }
@@ -347,6 +357,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Jaquettes, logos, illustrations et manuels de votre dossier de médias d’émulation (~/Emulation/Media/psx). Lus sur place, jamais copiés."
+          }
+        }
+      }
+    },
+    "Bring saves from an emulator's memory card, such as DuckStation's. Nothing on this profile's card is replaced." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importez les sauvegardes de la carte mémoire d’un émulateur, comme DuckStation. Rien n’est remplacé sur la carte de ce profil."
           }
         }
       }
@@ -981,6 +1001,26 @@
         }
       }
     },
+    "Imported the saves." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes importées."
+          }
+        }
+      }
+    },
+    "Import…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importer…"
+          }
+        }
+      }
+    },
     "In the Save Editor, choose Open directory…, press ⇧⌘G, then paste: the location of this profile's memory card is copied." : {
       "localizations" : {
         "fr" : {
@@ -1147,6 +1187,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mises à jour du lanceur"
+          }
+        }
+      }
+    },
+    "Left out, the card is full: %lld." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laissées de côté, la carte est pleine : %lld."
           }
         }
       }
@@ -1377,6 +1427,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aucun mod pour l’instant"
+          }
+        }
+      }
+    },
+    "No new saves." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune nouvelle sauvegarde."
           }
         }
       }
@@ -1861,6 +1921,16 @@
         }
       }
     },
+    "Saves imported: %lld." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes importées : %lld."
+          }
+        }
+      }
+    },
     "Saves — %@" : {
       "localizations" : {
         "fr" : {
@@ -2111,12 +2181,32 @@
         }
       }
     },
+    "That file can't be read." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce fichier ne peut pas être lu."
+          }
+        }
+      }
+    },
     "That folder already has an item named “%@”. Choose another folder." : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ce dossier contient déjà un élément nommé « %@ ». Choisissez un autre dossier."
+          }
+        }
+      }
+    },
+    "That isn't a memory card or a save file." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce n’est ni une carte mémoire ni un fichier de sauvegarde."
           }
         }
       }
@@ -2177,6 +2267,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Le téléchargement correspond à sa somme de contrôle. Décompression et vérification de la signature."
+          }
+        }
+      }
+    },
+    "The game couldn't import that file." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le jeu n’a pas pu importer ce fichier."
           }
         }
       }
@@ -2317,6 +2417,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "L’éditeur de sauvegardes ne s’est pas ouvert : %@"
+          }
+        }
+      }
+    },
+    "There are no Parasite Eve II saves on it. Only saves of the North American release can be imported." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elle ne contient aucune sauvegarde de Parasite Eve II. Seules les sauvegardes de la version nord-américaine peuvent être importées."
           }
         }
       }

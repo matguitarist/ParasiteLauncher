@@ -40,6 +40,12 @@ enum Snapshot {
                     model.saveEditorHint = second.uuid
                 }
                 model.saveEditorHint = nil
+                await run.shoot("saves-import", in: "sheets", settle: .seconds(0.8)) {
+                    model.backupMessage = String(localized: "Saves imported: \(2).") + " " + String(localized: "Already on the card: \(1).")
+                    model.backupsFor = second
+                }
+                model.backupsFor = nil
+                model.backupMessage = nil
             }
 
             if run.wants("settings") {
