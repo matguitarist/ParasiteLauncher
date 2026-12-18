@@ -9,7 +9,7 @@ Acceptance:
 - [unit] Each disc of both games is recognized from its files, on either game's page.
 - [unit] An archive, a CUE without its BIN, another game, an unsupported region and a damaged image each say why.
 - [live] A real image of each disc is recognized.
-Status: built, real discs not tried yet
+Status: done
 
 ### S-002 Install a port
 As the player, I install the newest release of a game in one click.
@@ -29,7 +29,7 @@ Acceptance:
 - [unit] Each game gets its own arguments and its profile's folders.
 - [self] Missing game files or discs say what to do.
 - [manual] Each game starts, saves in its profile, and Stop ends it.
-Status: built, games not started from the launcher yet
+Status: done
 
 ### S-004 Update without losing anything
 As the player, I update a game and my saves are backed up first.
@@ -70,7 +70,7 @@ Acceptance:
 - [unit] Each disc is recognized inside its CHD; a damaged or unsuitable CHD says why.
 - [unit] For the second game, the unpacked copy matches the original BIN, with every codec chdman uses for CDs.
 - [manual] Each game starts from a CHD.
-Status: built
+Status: done
 
 ## M2 Comfort (0.2.0)
 
