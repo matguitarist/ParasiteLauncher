@@ -1,3 +1,4 @@
+import LauncherKitUI
 import ParasiteLauncherKit
 import SwiftData
 import SwiftUI
@@ -14,20 +15,9 @@ struct ProfileSettings<Content: View>: View {
     var body: some View {
         if let profile = model.currentProfile ?? profiles.first {
             let isPlaying = model.isPlaying(profile)
-            Section {
-                Picker("Profile", selection: Binding(get: { profile.uuid }, set: { id in
-                    if let chosen = profiles.first(where: { $0.uuid == id }) { model.select(chosen) }
-                })) {
-                    ForEach(profiles) { profile in
-                        Text(verbatim: profile.name == profile.game.name ? profile.name : "\(profile.name) (\(profile.game.name))").tag(profile.uuid)
-                    }
-                }
-            } footer: {
-                if isPlaying {
-                    Text("Quit the game to change its settings here.")
-                } else if let failure {
-                    Label(failure, systemImage: "exclamationmark.triangle.fill").symbolRenderingMode(.multicolor)
-                }
+            ProfileSettingsSection(profiles: profiles, current: profile, isPlaying: isPlaying,
+                                   title: { $0.name == $0.game.name ? $0.name : "\($0.name) (\($0.game.name))" }) {
+                model.select($0)
             }
             .onAppear { load(profile) }
             .onChange(of: profile.uuid) { load(profile) }
@@ -36,6 +26,7 @@ struct ProfileSettings<Content: View>: View {
             .onChange(of: settings) { save(profile) }
             content(profile.game, $settings)
                 .disabled(isPlaying)
+            SettingsErrorSection(failure)
         } else {
             Section {
                 Text("Install a game first: its settings show here.")
@@ -77,7 +68,7 @@ struct DisplaySettingsView: View {
                         if wide, game == .parasiteEve2, settings.detail < 2 { settings.detail = 2 }
                     }
                 if game == .parasiteEve {
-                    Toggle("Fullscreen", isOn: $settings.fullscreen)
+                    Toggle("Full screen", isOn: $settings.fullscreen)
                     Toggle(isOn: $settings.smoothMotion) {
                         Text("Smoother motion")
                         Text("Draws extra frames between the game's own.")
@@ -115,23 +106,20 @@ struct DisplaySettingsView: View {
     }
 }
 
+/// Settings › Sound: the profile's volume, in the game's own file.
+struct SoundSettingsView: View {
+    var body: some View {
+        ProfileSettings { _, $settings in
+            Section("Sound") {
+                VolumeRow(value: $settings.volume)
+            }
+        }
+    }
+}
+
 struct GameplaySettingsView: View {
     var body: some View {
         ProfileSettings { game, $settings in
-            Section("Sound") {
-                LabeledContent("Volume") {
-                    HStack {
-                        Slider(value: Binding(
-                            get: { Double(settings.volume) },
-                            set: { settings.volume = Int($0.rounded()) }
-                        ), in: 0...100)
-                        .accessibilityLabel(Text("Volume"))
-                        Text((Double(settings.volume) / 100).formatted(.percent.precision(.fractionLength(0)).locale(.app)))
-                            .monospacedDigit()
-                            .frame(width: 48, alignment: .trailing)
-                    }
-                }
-            }
             Section {
                 switch game {
                 case .parasiteEve:

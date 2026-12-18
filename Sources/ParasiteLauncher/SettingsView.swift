@@ -27,6 +27,7 @@ struct SettingsView: View {
             switch tab {
             case .general: GeneralSettings()
             case .display: DisplaySettingsView()
+            case .sound: SoundSettingsView()
             case .gameplay: GameplaySettingsView()
             case .controls: ControlsSettingsView()
             case .appearance: AppearanceSettings()
@@ -42,7 +43,7 @@ struct SettingsView: View {
 }
 
 enum SettingsTab: String, CaseIterable, Identifiable {
-    case general, display, gameplay, controls, appearance, updates
+    case general, display, sound, gameplay, controls, appearance, updates
 
     var id: String { rawValue }
 
@@ -50,6 +51,7 @@ enum SettingsTab: String, CaseIterable, Identifiable {
         switch self {
         case .general: String(localized: "General")
         case .display: String(localized: "Display")
+        case .sound: String(localized: "Sound")
         case .gameplay: String(localized: "Gameplay")
         case .controls: String(localized: "Controls")
         case .appearance: String(localized: "Appearance")
@@ -61,6 +63,7 @@ enum SettingsTab: String, CaseIterable, Identifiable {
         switch self {
         case .general: "gearshape"
         case .display: "display"
+        case .sound: "speaker.wave.2"
         case .gameplay: "sparkles"
         case .controls: "gamecontroller"
         case .appearance: "paintpalette"
@@ -342,7 +345,7 @@ struct UpdateSettings: View {
 
     var body: some View {
         @Bindable var model = model
-        Section("Launcher Updates") {
+        Section("Automatic Updates") {
             Toggle(isOn: $model.checksForUpdates) {
                 Text("Check for updates automatically")
                 Text(updatesNote)
