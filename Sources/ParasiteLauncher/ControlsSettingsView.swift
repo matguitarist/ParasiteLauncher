@@ -15,25 +15,41 @@ struct ControlsSettingsView: View {
     private var controllers: ControllerMonitor { model.controllers }
 
     var body: some View {
+        ControllersSection(controllers, accent: Palette.accent)
+            .onAppear { controllers.startWatchingPresses() }
+            .onDisappear {
+                listening = nil
+                controllers.stopWatchingPresses()
+            }
+            .onChange(of: listening) { _, action in
+                if action != nil { listenForEscape() } else { stopListeningForEscape() }
+            }
         ProfileSettings { game, $settings in
             switch game {
             case .parasiteEve:
-                Section {
-                    ForEach(PadAction.gameButtons) { row($0, settings: $settings) }
-                } header: {
-                    Text("Buttons")
-                } footer: {
-                    Text("Click a button, then press the new one on your controller, or choose it from the menu.")
-                }
+                ButtonMappingSection(
+                    rows: PadAction.gameButtons.map { action in
+                        ButtonMappingRow(id: action.rawValue, title: action.label, isPressed: isPressed(settings.pad(action))) {
+                            padCell(action, settings: $settings)
+                        }
+                    },
+                    swap: nil,
+                    restore: {
+                        listening = nil
+                        for action in PadAction.gameButtons { settings.pads[action] = action.defaultValue }
+                    },
+                    canRestore: PadAction.gameButtons.contains { settings.pads[$0] != $0.defaultValue },
+                    accent: Palette.accentText
+                )
                 Section {
                     ForEach(PadAction.shortcuts) { row($0, settings: $settings) }
                     HStack {
                         Spacer()
-                        Button("Reset to Defaults") {
+                        Button("Restore Defaults") {
                             listening = nil
-                            settings.pads = GameSettings.defaultPads
+                            for action in PadAction.shortcuts { settings.pads[action] = action.defaultValue }
                         }
-                        .disabled(settings.pads == GameSettings.defaultPads)
+                        .disabled(PadAction.shortcuts.allSatisfy { settings.pads[$0] == $0.defaultValue })
                     }
                 } header: {
                     Text("Shortcuts")
@@ -41,65 +57,35 @@ struct ControlsSettingsView: View {
                     Text("They start unset and may share a button with the game. The settings menu opens when its two buttons are pressed together.")
                 }
             case .parasiteEve2:
-                Section {
-                    ForEach(PadAction.gameButtons) { action in
-                        LabeledContent {
+                ButtonMappingSection(
+                    rows: PadAction.gameButtons.map { action in
+                        ButtonMappingRow(id: action.rawValue, title: action.label, isPressed: isPressed(action.defaultValue)) {
                             ControllerButtonLabel(PadBinding.button(action.defaultValue)!, on: controllers.iconFamily)
                                 .pressedHighlight(isPressed(action.defaultValue), accent: Palette.accent, cornerRadius: Radius.control)
-                        } label: {
-                            playStationLabel(action)
                         }
-                    }
-                } header: {
-                    Text("Buttons")
-                } footer: {
-                    Text("Parasite Eve II's controller buttons can't be changed yet. Its keys can: press Esc in the game, then Controls.")
-                }
+                    },
+                    swap: nil,
+                    restore: {},
+                    canRestore: false,
+                    accent: Palette.accentText,
+                    footer: Text("Parasite Eve II's controller buttons can't be changed yet. Its keys can: press Esc in the game, then Controls.")
+                )
             }
         }
-        Section {
-            ConnectedControllersList(controllers, accent: Palette.accent)
-            ControllerIconsPicker(selection: Bindable(controllers).chosenIcons)
-                .help("The buttons shown on this page")
-        } header: {
-            Text("Controllers")
-        }
-        .onAppear { controllers.startWatchingPresses() }
-        .onDisappear {
-            listening = nil
-            controllers.stopWatchingPresses()
-        }
-        .onChange(of: listening) { _, action in
-            if action != nil { listenForEscape() } else { stopListeningForEscape() }
-        }
+    }
+
+    private func padCell(_ action: PadAction, settings: Binding<GameSettings>) -> some View {
+        let value = settings.wrappedValue.pad(action)
+        return ControllerButtonPicker(String(localized: "Controller button for \(action.label)"),
+                                      selection: Binding { PadBinding.button(value) } set: { settings.wrappedValue.assign($0, to: action) },
+                                      isListening: Binding { listening == action } set: { listening = $0 ? action : nil },
+                                      monitor: controllers, choices: PadBinding.choices,
+                                      unknown: value == PadBinding.none ? nil : String(localized: "Other (\(value))"))
+            .pressedHighlight(isPressed(value), accent: Palette.accent, cornerRadius: Radius.control)
     }
 
     private func row(_ action: PadAction, settings: Binding<GameSettings>) -> some View {
-        let value = settings.wrappedValue.pad(action)
-        return LabeledContent {
-            ControllerButtonPicker(String(localized: "Controller button for \(action.label)"),
-                                   selection: Binding { PadBinding.button(value) } set: { settings.wrappedValue.assign($0, to: action) },
-                                   isListening: Binding { listening == action } set: { listening = $0 ? action : nil },
-                                   monitor: controllers, choices: PadBinding.choices,
-                                   unknown: value == PadBinding.none ? nil : String(localized: "Other (\(value))"))
-                .pressedHighlight(isPressed(value), accent: Palette.accent, cornerRadius: Radius.control)
-        } label: {
-            if action.isShortcut {
-                Text(action.label)
-            } else {
-                playStationLabel(action)
-            }
-        }
-    }
-
-    /// The button the game knows, as the original controller had it: Select and Start, not a newer pad's names.
-    private func playStationLabel(_ action: PadAction) -> some View {
-        HStack(spacing: Space.xs) {
-            // Select and Start have no picture of their own on the original pad: keep the names lined up.
-            ControllerButtonIcon(action.playStationButton!, on: .playStation)
-                .opacity(action == .select || action == .start ? 0 : 1)
-            Text(action.label)
-        }
+        LabeledContent(action.label) { padCell(action, settings: settings) }
     }
 
     private func isPressed(_ value: Int) -> Bool {

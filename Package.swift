@@ -16,7 +16,7 @@ let package = Package(
         .package(url: "https://github.com/matguitarist/FileKit", from: "0.4.0"),
         .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.1"),
         // Connected controllers, their buttons' names and icons.
-        .package(url: "https://github.com/matguitarist/ControllerKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/ControllerKit", from: "0.8.0"),
     ],
     targets: [
         // Reads CHD disc images. See Vendor/README.md.

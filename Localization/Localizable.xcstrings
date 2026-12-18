@@ -1851,7 +1851,7 @@
         }
       }
     },
-    "Reset to Defaults" : {
+    "Restore Defaults" : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
