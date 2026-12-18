@@ -15,6 +15,8 @@ let package = Package(
         .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.3.0"),
         .package(url: "https://github.com/matguitarist/FileKit", from: "0.4.0"),
         .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.1"),
+        // Connected controllers, their buttons' names and icons.
+        .package(url: "https://github.com/matguitarist/ControllerKit", from: "0.4.0"),
     ],
     targets: [
         // Reads CHD disc images. See Vendor/README.md.
@@ -28,6 +30,7 @@ let package = Package(
                 .product(name: "ProcessKit", package: "ProcessKit"),
                 .product(name: "ArchiveKit", package: "ArchiveKit"),
                 .product(name: "DownloadKit", package: "DownloadKit"),
+                .product(name: "ControllerKit", package: "ControllerKit"),
             ]
         ),
         .executableTarget(
@@ -42,6 +45,8 @@ let package = Package(
                 .product(name: "DownloadKit", package: "DownloadKit"),
                 .product(name: "FileKit", package: "FileKit"),
                 .product(name: "AppTestKit", package: "AppTestKit"),
+                .product(name: "ControllerKit", package: "ControllerKit"),
+                .product(name: "ControllerKitUI", package: "ControllerKit"),
             ],
             swiftSettings: [.defaultIsolation(MainActor.self)],
             linkerSettings: [.unsafeFlags(["-Xlinker", "-rpath", "-Xlinker", "@executable_path/../Frameworks"])]
@@ -54,6 +59,7 @@ let package = Package(
                 .product(name: "DownloadKit", package: "DownloadKit"),
                 .product(name: "ArchiveKit", package: "ArchiveKit"),
                 .product(name: "LogKit", package: "LogKit"),
+                .product(name: "ControllerKit", package: "ControllerKit"),
             ]
         ),
     ]

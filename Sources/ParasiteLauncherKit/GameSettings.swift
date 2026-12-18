@@ -28,6 +28,8 @@ public struct GameSettings: Equatable, Sendable {
     public var vsync = VSync.automatic
     public var fastForward = 2
     public var fastForwardToggles = false
+    /// Its controller buttons, PadBinding values.
+    public var pads = GameSettings.defaultPads
 
     // Parasite Eve II only.
     public var screenRelativeMovement = false
@@ -77,7 +79,7 @@ public struct GameSettings: Equatable, Sendable {
                 number("game", "speed", 2...4, \.fastForward),
                 flag("game", "speed_toggle", \.fastForwardToggles),
                 flag("mods", "hd_backgrounds", \.hdBackgrounds),
-            ]
+            ] + padFields()
         case .parasiteEve2:
             return [
                 number("", "scale", 1...8, \.detail),

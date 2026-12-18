@@ -1,6 +1,7 @@
 import AppKit
 import AppShellUpdates
 import AppTestKit
+import ControllerKit
 import DownloadKit
 import FileKit
 import LogKit
@@ -130,6 +131,8 @@ final class AppModel {
         }
     }
     var settingsTab: SettingsTab = .general
+    /// The connected controllers, for Settings › Controls.
+    let controllers = ControllerMonitor.forApp(defaults: Store.isOverridden ? nil : .standard)
     var language = AppLanguage.current {
         didSet { language.apply() }
     }

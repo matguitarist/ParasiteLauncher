@@ -14,6 +14,7 @@ Un lanceur Mac pour **Parasite Eve** et **Parasite Eve II**. Il installe les por
 - Garde des profils : chacun a ses sauvegardes, ses réglages et ses mods.
 - Sauvegarde vos parties avant chaque mise à jour, et quand vous le demandez.
 - Règle le détail de l’image, l’écran large, le lissage, le volume et plus avant de jouer.
+- Affiche vos manettes et vous laisse choisir les boutons de manette du premier jeu, avec les noms de votre manette.
 - Active les mods intégrés du premier jeu et ajoute des traductions de la communauté.
 
 ## Ce qu’il faut

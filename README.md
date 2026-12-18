@@ -14,6 +14,7 @@ A Mac launcher for **Parasite Eve** and **Parasite Eve II**. It installs the nat
 - Keeps profiles: each has its own saves, settings and mods.
 - Backs up saves, before every update and whenever you ask.
 - Sets picture detail, widescreen, smoothing, volume and more before you play.
+- Shows your controllers, and lets you choose the first game's controller buttons, with your pad's own names.
 - Turns on the first game's built-in mods and adds community translations.
 
 ## What you need

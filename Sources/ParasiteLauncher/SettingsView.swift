@@ -1,5 +1,6 @@
 import AppKit
 import AppShellUpdates
+import ControllerKit
 import ParasiteLauncherKit
 import SwiftData
 import SwiftUI
@@ -26,6 +27,7 @@ struct SettingsView: View {
             case .general: GeneralSettings()
             case .display: DisplaySettingsView()
             case .gameplay: GameplaySettingsView()
+            case .controls: ControlsSettingsView()
             case .appearance: AppearanceSettings()
             case .updates: UpdateSettings()
             }
@@ -37,7 +39,7 @@ struct SettingsView: View {
 }
 
 enum SettingsTab: String, CaseIterable, Identifiable {
-    case general, display, gameplay, appearance, updates
+    case general, display, gameplay, controls, appearance, updates
 
     var id: String { rawValue }
 
@@ -46,6 +48,7 @@ enum SettingsTab: String, CaseIterable, Identifiable {
         case .general: String(localized: "General")
         case .display: String(localized: "Display")
         case .gameplay: String(localized: "Gameplay")
+        case .controls: String(localized: "Controls")
         case .appearance: String(localized: "Appearance")
         case .updates: String(localized: "Updates")
         }
@@ -56,6 +59,7 @@ enum SettingsTab: String, CaseIterable, Identifiable {
         case .general: "gearshape"
         case .display: "display"
         case .gameplay: "sparkles"
+        case .controls: "gamecontroller"
         case .appearance: "paintpalette"
         case .updates: "arrow.triangle.2.circlepath"
         }
@@ -232,6 +236,9 @@ struct AboutSection: View {
                     Link("PE2 Decomp", destination: Credits.decomp2)
                 }
             }
+            LabeledContent("Button icons") {
+                Link(ControllerIcons.creditName, destination: ControllerIcons.creditURL)
+            }
         } header: {
             Text("About")
         } footer: {
@@ -248,7 +255,7 @@ enum AboutCredits {
         return [
             .text(installed.joined(separator: "\n")),
             .text(String(localized: "The native ports are by \(Credits.portAuthor), built on PsyZ and the games' decompilations.")),
-            .links(Game.allCases.map { ($0.name, $0.page) } + [("PsyZ", Credits.psyz)]),
+            .links(Game.allCases.map { ($0.name, $0.page) } + [("PsyZ", Credits.psyz), (ControllerIcons.creditName, ControllerIcons.creditURL)]),
             .text(String(localized: "Parasite Launcher ships no game files. Unofficial: not affiliated with Square Enix or the ports' authors.")),
         ]
     }

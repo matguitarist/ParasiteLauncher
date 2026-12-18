@@ -74,6 +74,16 @@ Status: done
 
 ## M2 Comfort (0.2.0)
 
+### S-013 Choose my controller's buttons
+As the player, I see my controllers and set the first game's controller buttons in Settings, with my pad's own names.
+Screens: settings-controls, settings-controls-pe2
+Acceptance:
+- [unit] The defaults are PsyZ's; a game button trades places with the one that had it; a shortcut can share or be unset.
+- [unit] Only the changed keys of parasite-eve.toml's [controller] section are written; the keyboard's stay.
+- [snap] Each row shows the PlayStation button and the one it is on this controller; a press lights its row.
+- [manual] The game plays with the new buttons.
+Status: built
+
 ### S-008 Open the Save Editor
 As the player, I open the port's own Save Editor on my profile's memory cards.
 Status: todo

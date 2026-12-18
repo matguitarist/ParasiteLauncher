@@ -24,6 +24,13 @@ extension SelfTest {
                 settings.volume = 55
                 try? settings.save(game, profile: profile.folder)
                 check("\(game.rawValue) settings round-trip", GameSettings.load(game, profile: profile.folder) == settings)
+                if game == .parasiteEve {
+                    settings.assign(.top, to: .cross)
+                    settings.assign(.l3, to: .speed)
+                    try? settings.save(game, profile: profile.folder)
+                    let pads = GameSettings.load(game, profile: profile.folder)
+                    check("controller buttons saved, the old one traded", pads.pad(.cross) == 3 && pads.pad(.triangle) == 0 && pads.pad(.speed) == 7)
+                }
 
                 let card = ProfileBuilder.data(in: profile.folder).appending(path: "memory-cards/bu00/SAVE")
                 let save = Data("save".utf8)

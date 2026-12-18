@@ -371,6 +371,26 @@
         }
       }
     },
+    "Button icons" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icônes des boutons"
+          }
+        }
+      }
+    },
+    "Buttons" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boutons"
+          }
+        }
+      }
+    },
     "Calculating…" : {
       "localizations" : {
         "fr" : {
@@ -471,12 +491,12 @@
         }
       }
     },
-    "Choose the fast-forward button in the game: press Esc, then Controls." : {
+    "Choose the fast-forward button in the Controls tab." : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez le bouton d’avance rapide dans le jeu : appuyez sur Échap, puis ouvrez Controls."
+            "value" : "Choisissez le bouton d’avance rapide dans l’onglet Commandes."
           }
         }
       }
@@ -511,6 +531,16 @@
         }
       }
     },
+    "Click a button, then press the new one on your controller, or choose it from the menu." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur un bouton, puis appuyez sur le nouveau sur votre manette, ou choisissez-le dans le menu."
+          }
+        }
+      }
+    },
     "Community translations, as .pelang files. The game asks which one to use the first time, then F1 changes it." : {
       "localizations" : {
         "fr" : {
@@ -527,6 +557,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Continuer"
+          }
+        }
+      }
+    },
+    "Controller button for %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bouton de manette pour %@"
+          }
+        }
+      }
+    },
+    "Controllers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manettes"
           }
         }
       }
@@ -701,6 +751,16 @@
         }
       }
     },
+    "Fast forward" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avance rapide"
+          }
+        }
+      }
+    },
     "Fast-forward button" : {
       "localizations" : {
         "fr" : {
@@ -871,7 +931,7 @@
         }
       }
     },
-    "HD backgrounds" : {
+    "HD Backgrounds" : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
@@ -881,7 +941,7 @@
         }
       }
     },
-    "HD Backgrounds" : {
+    "HD backgrounds" : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
@@ -1151,6 +1211,16 @@
         }
       }
     },
+    "Mods menu" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu des mods"
+          }
+        }
+      }
+    },
     "Move profiles, saves and logs to another folder, such as an external drive" : {
       "localizations" : {
         "fr" : {
@@ -1171,22 +1241,22 @@
         }
       }
     },
-    "Move…" : {
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Déplacer…"
-          }
-        }
-      }
-    },
     "Movement" : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Déplacement"
+          }
+        }
+      }
+    },
+    "Move…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer…"
           }
         }
       }
@@ -1397,6 +1467,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "D’origine"
+          }
+        }
+      }
+    },
+    "Other (%lld)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autre (%lld)"
+          }
+        }
+      }
+    },
+    "Parasite Eve II's controller buttons can't be changed yet. Its keys can: press Esc in the game, then Controls." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les boutons de manette de Parasite Eve II ne peuvent pas encore être changés. Ses touches, oui : appuyez sur Échap dans le jeu, puis ouvrez Controls."
           }
         }
       }
@@ -1641,6 +1731,16 @@
         }
       }
     },
+    "Reset to Defaults" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rétablir les valeurs par défaut"
+          }
+        }
+      }
+    },
     "Restart Now" : {
       "localizations" : {
         "fr" : {
@@ -1721,22 +1821,22 @@
         }
       }
     },
-    "Saves — %@" : {
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sauvegardes — %@"
-          }
-        }
-      }
-    },
     "Saves are always backed up before a game is updated." : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Les parties sont toujours sauvegardées avant la mise à jour d’un jeu."
+          }
+        }
+      }
+    },
+    "Saves — %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegardes — %@"
           }
         }
       }
@@ -1761,12 +1861,62 @@
         }
       }
     },
+    "Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture d’écran"
+          }
+        }
+      }
+    },
+    "Select" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select"
+          }
+        }
+      }
+    },
     "Set keys and buttons in the game: press Esc, then Controls." : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Réglez les touches et les boutons dans le jeu : appuyez sur Échap, puis ouvrez Controls."
+          }
+        }
+      }
+    },
+    "Settings menu" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu des réglages"
+          }
+        }
+      }
+    },
+    "Settings menu, held with" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu des réglages, maintenu avec"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccourcis"
           }
         }
       }
@@ -1861,6 +2011,16 @@
         }
       }
     },
+    "Start" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
     "Start %@ (⌘R)" : {
       "localizations" : {
         "fr" : {
@@ -1927,6 +2087,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ce dossier contient déjà un élément nommé « %@ ». Choisissez un autre dossier."
+          }
+        }
+      }
+    },
+    "The buttons shown on this page" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les boutons affichés sur cette page"
           }
         }
       }
@@ -2107,6 +2277,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ce profil n’a encore aucune sauvegarde."
+          }
+        }
+      }
+    },
+    "They start unset and may share a button with the game. The settings menu opens when its two buttons are pressed together." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ils ne sont pas définis au départ et peuvent partager un bouton avec le jeu. Le menu des réglages s’ouvre quand ses deux boutons sont pressés ensemble."
           }
         }
       }

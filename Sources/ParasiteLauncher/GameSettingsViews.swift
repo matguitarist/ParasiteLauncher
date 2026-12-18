@@ -152,7 +152,7 @@ struct GameplaySettingsView: View {
                 Text("Controls")
             } footer: {
                 switch game {
-                case .parasiteEve: Text("Choose the fast-forward button in the game: press Esc, then Controls.")
+                case .parasiteEve: Text("Choose the fast-forward button in the Controls tab.")
                 case .parasiteEve2: Text("Set keys and buttons in the game: press Esc, then Controls.")
                 }
             }

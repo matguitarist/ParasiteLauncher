@@ -1,6 +1,7 @@
 import AppKit
 import AppTestKit
 import ParasiteLauncherKit
+import SwiftData
 import SwiftUI
 
 enum Snapshot {
@@ -34,11 +35,19 @@ enum Snapshot {
 
             if run.wants("settings") {
                 model.sidebar = .parasiteEve
+                let main = WindowShot.mainWindow()
                 await run.shootSettings(
                     tabs: SettingsTab.allCases.map(\.rawValue),
                     open: { openSettings() },
                     select: { model.settingsTab = SettingsTab(rawValue: $0)! }
                 )
+                // The second game's buttons can't be changed: its own page.
+                if let second = (try? model.context.fetch(FetchDescriptor<Profile>()))?.first(where: { $0.game == .parasiteEve2 }) {
+                    await run.shoot("settings-controls-pe2", in: "settings", window: { WindowShot.otherWindow(excluding: [main]) }) {
+                        model.select(second)
+                        model.settingsTab = .controls
+                    }
+                }
             }
             run.finish()
         }
