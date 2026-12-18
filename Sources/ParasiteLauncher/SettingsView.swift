@@ -1,6 +1,7 @@
 import AppKit
 import AppShellUpdates
 import ControllerKit
+import FileKit
 import ParasiteLauncherKit
 import SwiftData
 import SwiftUI
@@ -29,7 +30,9 @@ struct SettingsView: View {
             case .gameplay: GameplaySettingsView()
             case .controls: ControlsSettingsView()
             case .appearance: AppearanceSettings()
-            case .updates: UpdateSettings()
+            case .updates:
+                UpdateSettings()
+                OldVersionsSection()
             }
         }
         .formStyle(.grouped)
@@ -263,6 +266,75 @@ enum AboutCredits {
     @MainActor static func make(versions: [Game: String]) -> NSAttributedString { AboutPanel.text(credits(versions: versions)) }
 
     @MainActor static func show(versions: [Game: String]) { AboutPanel.show(credits(versions: versions)) }
+}
+
+/// Port versions no profile plays any more, and the space they take.
+struct OldVersionsSection: View {
+    @Environment(AppModel.self) private var model
+    @State private var unused: [OldReleases.Release] = []
+    @State private var sizes: [URL: Int64] = [:]
+    @State private var confirming = false
+    @State private var failure: String?
+
+    var body: some View {
+        Section {
+            if unused.isEmpty {
+                Text("Every installed version is played by a profile.")
+                    .foregroundStyle(.secondary)
+            } else {
+                ForEach(unused, id: \.self) { release in
+                    LabeledContent {
+                        Text(sizes[release.folder].map { $0.formatted(.byteCount(style: .file).locale(.app)) } ?? String(localized: "Calculating…"))
+                    } label: {
+                        Text(verbatim: "\(release.game.name) \(release.version)")
+                    }
+                }
+                HStack {
+                    Spacer()
+                    Button("Remove Unused Versions…") { confirming = true }
+                        .disabled(model.isPlaying || model.install != nil)
+                }
+            }
+            if let failure {
+                Label(failure, systemImage: "exclamationmark.triangle.fill")
+                    .symbolRenderingMode(.multicolor)
+            }
+        } header: {
+            Text("Older Versions")
+        } footer: {
+            Text("Versions that no profile plays. Removing them gives back their space; profiles and saves stay.")
+        }
+        .task(id: model.profiles.map(\.gameVersion)) { await refresh() }
+        .confirmationDialog("Remove the unused versions?", isPresented: $confirming) {
+            Button("Remove", role: .destructive) { remove() }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("They can be downloaded again if a profile needs one.")
+        }
+    }
+
+    private func refresh() async {
+        var inUse = Dictionary(grouping: model.profiles, by: \.game).mapValues { Set($0.map(\.gameVersion)) }
+        if let install = model.install, let version = install.version { inUse[install.game, default: []].insert(version) }
+        let releases = DataFolder.releases
+        let found = OldReleases.unused(in: releases, inUse: inUse)
+        unused = found
+        sizes = await Task.detached(priority: .utility) {
+            Dictionary(uniqueKeysWithValues: found.map { ($0.folder, FolderMove.size(of: $0.folder, excluding: [])) })
+        }.value
+    }
+
+    private func remove() {
+        failure = nil
+        do {
+            try OldReleases.remove(unused)
+            model.log.post(.info, "Removed unused versions: \(unused.map { "\($0.game.rawValue) \($0.version)" }.joined(separator: ", "))", source: "Updates")
+        } catch {
+            model.log.post(.error, "Unable to remove unused versions: \(error.localizedDescription)", source: "Updates")
+            failure = String(localized: "Some versions couldn't be removed.")
+        }
+        Task { await refresh() }
+    }
 }
 
 struct UpdateSettings: View {

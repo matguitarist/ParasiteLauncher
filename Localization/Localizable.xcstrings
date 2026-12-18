@@ -791,6 +791,16 @@
         }
       }
     },
+    "Every installed version is played by a profile." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaque version installée est jouée par un profil."
+          }
+        }
+      }
+    },
     "Fast forward" : {
       "localizations" : {
         "fr" : {
@@ -1521,6 +1531,16 @@
         }
       }
     },
+    "Older Versions" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anciennes versions"
+          }
+        }
+      }
+    },
     "On" : {
       "localizations" : {
         "fr" : {
@@ -1767,6 +1787,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Supprimer"
+          }
+        }
+      }
+    },
+    "Remove the unused versions?" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer les versions inutilisées ?"
+          }
+        }
+      }
+    },
+    "Remove Unused Versions…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer les versions inutilisées…"
           }
         }
       }
@@ -2097,6 +2137,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mouvements plus fluides"
+          }
+        }
+      }
+    },
+    "Some versions couldn't be removed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certaines versions n’ont pas pu être supprimées."
           }
         }
       }
@@ -2441,6 +2491,16 @@
         }
       }
     },
+    "They can be downloaded again if a profile needs one." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elles peuvent être téléchargées de nouveau si un profil en a besoin."
+          }
+        }
+      }
+    },
     "They start unset and may share a button with the game. The settings menu opens when its two buttons are pressed together." : {
       "localizations" : {
         "fr" : {
@@ -2757,6 +2817,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Version %1$@, portage natif de %2$@"
+          }
+        }
+      }
+    },
+    "Versions that no profile plays. Removing them gives back their space; profiles and saves stay." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les versions qu’aucun profil ne joue. Les supprimer libère leur espace ; les profils et les sauvegardes restent."
           }
         }
       }

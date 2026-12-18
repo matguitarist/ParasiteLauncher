@@ -50,6 +50,10 @@ enum Snapshot {
 
             if run.wants("settings") {
                 model.sidebar = .parasiteEve
+                // An old version no seeded profile plays, for Updates › Older Versions.
+                let old = DataFolder.releases.appending(path: "pe1/0.16.2/Parasite Eve.app/Contents")
+                try? FileManager.default.createDirectory(at: old, withIntermediateDirectories: true)
+                try? Data(count: 26_000_000).write(to: old.appending(path: "payload"))
                 let main = WindowShot.mainWindow()
                 await run.shootSettings(
                     tabs: SettingsTab.allCases.map(\.rawValue),

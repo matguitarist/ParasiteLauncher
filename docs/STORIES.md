@@ -117,7 +117,11 @@ Status: built
 
 ### S-011 Remove old versions
 As the player, I get back the space of releases no profile uses.
-Status: todo
+Screens: settings-updates
+Acceptance:
+- [unit] Only version folders no profile plays are listed, oldest first; an unpack in progress stays.
+- [snap] Settings › Updates lists them with their size, and removes them after a confirmation.
+Status: built
 
 ## Later
 - RetroAchievements (AchievementsKit) if a port supports them.
