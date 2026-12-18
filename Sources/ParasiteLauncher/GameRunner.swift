@@ -106,6 +106,8 @@ extension AppModel {
         defer { startingGame = false }
         playFailure = nil
         lastGameFailure = nil
+        saveEditorHint = nil
+        saveEditorError = nil
         guard await restoreUnpackedDiscs(of: game) else { return }
         if autoBackupBeforePlay { await backUpQuietly(profile, label: "before play") }
         log.post(.info, "Starting \(profile.name) (\(game.repo) \(profile.gameVersion))", source: "Play")

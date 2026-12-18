@@ -86,7 +86,13 @@ Status: built
 
 ### S-008 Open the Save Editor
 As the player, I open the port's own Save Editor on my profile's memory cards.
-Status: todo
+Screens: save-editor-hint
+Acceptance:
+- [unit] The first game's editor gets the profile's bu00 and settings folder; the second's card folder is card0.
+- [unit] A release without an editor has no button.
+- [snap] For the second game, a note says how to open the copied card folder in its editor.
+- [manual] Each editor opens with the profile's saves; saves are backed up first.
+Status: built
 
 ### S-009 Download HD backgrounds from the launcher
 As the player, I get the HD packs without starting the game, once for all profiles.

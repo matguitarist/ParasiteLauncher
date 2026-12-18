@@ -741,6 +741,16 @@
         }
       }
     },
+    "Edit this profile's saves with the port's Save Editor. Your saves are backed up first; quit the editor before playing." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifiez les sauvegardes de ce profil avec l’éditeur de sauvegardes du portage. Vos sauvegardes sont copiées d’abord ; quittez l’éditeur avant de jouer."
+          }
+        }
+      }
+    },
     "Enhancements" : {
       "localizations" : {
         "fr" : {
@@ -957,6 +967,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maintenir"
+          }
+        }
+      }
+    },
+    "In the Save Editor, choose Open directory…, press ⇧⌘G, then paste: the location of this profile's memory card is copied." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans l’éditeur, choisissez Open directory…, appuyez sur ⇧⌘G, puis collez : l’emplacement de la carte mémoire de ce profil est copié."
           }
         }
       }
@@ -1791,6 +1811,16 @@
         }
       }
     },
+    "Save Editor" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Éditeur de sauvegardes"
+          }
+        }
+      }
+    },
     "Save the log and settings to a zip on your Desktop, without game files" : {
       "localizations" : {
         "fr" : {
@@ -2261,12 +2291,32 @@
         }
       }
     },
+    "The profile's folder can't be written." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le dossier du profil ne peut pas être modifié."
+          }
+        }
+      }
+    },
     "The release is missing a SHA-256 checksum, so it can't be verified." : {
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "La version n’a pas de somme de contrôle SHA-256 et ne peut pas être vérifiée."
+          }
+        }
+      }
+    },
+    "The Save Editor didn't open: %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’éditeur de sauvegardes ne s’est pas ouvert : %@"
           }
         }
       }
@@ -2357,6 +2407,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ce portage démarre avec le disque 1."
+          }
+        }
+      }
+    },
+    "This version of the game has no Save Editor. Install it again or update it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette version du jeu n’a pas d’éditeur de sauvegardes. Installez-la de nouveau ou mettez-la à jour."
           }
         }
       }

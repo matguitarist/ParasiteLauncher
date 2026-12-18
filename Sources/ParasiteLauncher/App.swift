@@ -212,6 +212,9 @@ final class AppModel {
     var duplicating = false
     var profileMessage: ProfileMessage?
     var backupsFor: Profile?
+    /// The profile whose Save Editor was just opened, when the editor has to be shown the card folder.
+    var saveEditorHint: UUID?
+    var saveEditorError: String?
     var backingUp = false
     var backupMessage: String?
     var backupError: String?

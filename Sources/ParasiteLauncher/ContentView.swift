@@ -240,8 +240,24 @@ struct ProfileSummary: View {
                         Button("Install Again") { model.startInstall(game, updating: profile) }
                     }
                 }
+                if model.saveEditorHint == profile.uuid {
+                    Label("In the Save Editor, choose Open directory…, press ⇧⌘G, then paste: the location of this profile's memory card is copied.", systemImage: "doc.on.clipboard")
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: 460)
+                } else if let error = model.saveEditorError {
+                    Label(error, systemImage: "exclamationmark.triangle.fill")
+                        .symbolRenderingMode(.multicolor)
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: 460)
+                }
                 HStack(spacing: Space.lg) {
                     Button("Saves…") { model.backupsFor = profile }
+                    if model.hasSaveEditor(profile) {
+                        Button("Save Editor") { Task { await model.openSaveEditor(profile) } }
+                            .help("Edit this profile's saves with the port's Save Editor. Your saves are backed up first; quit the editor before playing.")
+                            .disabled(model.isPlaying(profile))
+                    }
                     Button("Show in Finder") { NSWorkspace.shared.activateFileViewerSelecting([profile.folder]) }
                     if let manual = model.gameArt[game]?.manual {
                         Button("Manual") { NSWorkspace.shared.open(manual) }

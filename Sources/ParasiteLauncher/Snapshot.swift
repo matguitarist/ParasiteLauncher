@@ -33,6 +33,15 @@ enum Snapshot {
             }
             model.install = nil
 
+            if let second = (try? model.context.fetch(FetchDescriptor<Profile>()))?.first(where: { $0.game == .parasiteEve2 }) {
+                await run.shoot("save-editor-hint", in: "states", settle: .seconds(0.8)) {
+                    model.sidebar = .parasiteEve2
+                    model.select(second)
+                    model.saveEditorHint = second.uuid
+                }
+                model.saveEditorHint = nil
+            }
+
             if run.wants("settings") {
                 model.sidebar = .parasiteEve
                 let main = WindowShot.mainWindow()
