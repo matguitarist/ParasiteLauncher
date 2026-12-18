@@ -101,7 +101,7 @@ struct DisplaySettingsView: View {
                 Toggle("Smooth lighting", isOn: $settings.dynamicLighting)
                 Toggle(isOn: $settings.hdBackgrounds) {
                     Text("HD backgrounds")
-                    Text("Once downloaded in the game: press Esc, then Mods. Needs 2× detail or more.")
+                    Text("Download them once in the game: press Esc, then Mods. Every profile of the game uses the same copy. Needs 2× detail or more.")
                 }
             } header: {
                 Text("Enhancements")

@@ -43,6 +43,11 @@ extension SelfTest {
                 if let zip { try? await SaveBackup(game.saves).restore(zip.url, into: profile.savesFolder) }
                 check("\(game.rawValue) save backup restored", (try? Data(contentsOf: card)) == save)
 
+                try? HDPacks.link(profile: profile.folder, to: DataFolder.hdPacks(game))
+                check("\(game.rawValue) HD backgrounds shared from the data folder",
+                      (try? fm.destinationOfSymbolicLink(atPath: HDPacks.folder(in: profile.folder).path)) != nil
+                      && fm.fileExists(atPath: DataFolder.hdPacks(game).path))
+
                 model.sidebar = SidebarItem(game)
                 await model.play()
                 check("\(game.rawValue) doesn't start without its files", model.running == nil && model.playFailure?.error == .gameMissing)

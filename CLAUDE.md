@@ -34,6 +34,9 @@ Shared rules for how every project is laid out and named:
   - Parasite Eve: `RECOMPLAUNCHER_DATA` and `PE_CONFIG_HOME`. `parasite-eve.toml` must exist before the first start,
     or the game opens its own setup wizard. We write it with screenshot uploads off.
   - Parasite Eve II: `PE2_CONFIG_DIR` (`settings.ini`, crash reports) and `PE2_MEMORY_CARD_DIR`.
+- **HD backgrounds** are downloaded by the games themselves into `data/mods/upscale`, a relative link to
+  `<Data>/HD Backgrounds/<game>/` made before each start (`HDPacks.swift`). The second game keeps full paths, so they
+  are pointed at the profile that starts.
 - **Settings files belong to the games**, which rewrite them when they run. We change only the keys shown in Settings,
   only while the game is closed. `settings.ini` has no sections and no spaces around "=" (`FlatFile`).
 - **Discs are read in place** and recognized by the files on them, with the ports' own rules. CHDs are read with

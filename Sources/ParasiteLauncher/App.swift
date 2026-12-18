@@ -328,6 +328,8 @@ nonisolated enum DataFolder {
     /// The second game's CHD discs, unpacked.
     static var discs: URL { url.appending(path: "Discs", directoryHint: .isDirectory) }
     static var keptSaves: URL { url.appending(path: "Kept Saves", directoryHint: .isDirectory) }
+    /// Each game's HD background packs, shared by its profiles.
+    static func hdPacks(_ game: Game) -> URL { url.appending(path: "HD Backgrounds/\(game.rawValue)", directoryHint: .isDirectory) }
 
     static func updateCache(_ game: Game) -> URL { url.appending(path: "latest-release-\(game.rawValue).json") }
 

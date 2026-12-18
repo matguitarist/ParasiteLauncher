@@ -112,6 +112,13 @@ extension AppModel {
         if autoBackupBeforePlay { await backUpQuietly(profile, label: "before play") }
         log.post(.info, "Starting \(profile.name) (\(game.repo) \(profile.gameVersion))", source: "Play")
         do {
+            try HDPacks.link(profile: profile.folder, to: DataFolder.hdPacks(game))
+            try HDPacks.prepareLaunch(game, profile: profile.folder)
+        } catch {
+            // The game still plays; it would download its own pack again.
+            log.post(.warning, "Unable to share the HD backgrounds with \(profile.name): \(error.localizedDescription)", source: "Play")
+        }
+        do {
             running = try GameRunner(profile: profile, discs: discFiles(of: game)) { [weak self] status in
                 self?.gameEnded(status: status)
             }

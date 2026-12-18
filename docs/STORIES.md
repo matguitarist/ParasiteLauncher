@@ -94,9 +94,16 @@ Acceptance:
 - [manual] Each editor opens with the profile's saves; saves are backed up first.
 Status: built
 
-### S-009 Download HD backgrounds from the launcher
-As the player, I get the HD packs without starting the game, once for all profiles.
-Status: todo
+### S-009 Download the HD backgrounds once for all profiles
+As the player, I download a game's HD backgrounds once in the game, and every profile of that game uses them.
+Acceptance:
+- [unit] Each profile's mods/upscale is a relative link to one folder per game; packs a profile already had move in.
+- [unit] Before the second game starts, its pack pointer and settings point at the current profile's folder.
+- [self] A profile's pack folder is a link into the data folder.
+- [manual] A pack downloaded in one profile shows in another without downloading again.
+Status: built
+Note: the packs come from the port author's server through the game's own downloader (pe.polanka.ovh, with its own
+checks); the launcher shares them rather than downloading them itself, so there is one downloader to trust.
 
 ### S-010 Import saves from an emulator
 As the player, I bring a memory card from DuckStation into a profile.

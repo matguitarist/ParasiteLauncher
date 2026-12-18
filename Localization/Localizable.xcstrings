@@ -701,6 +701,16 @@
         }
       }
     },
+    "Download them once in the game: press Esc, then Mods. Every profile of the game uses the same copy. Needs 2× detail or more." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Téléchargez-les une fois dans le jeu : appuyez sur Échap, puis ouvrez Mods. Tous les profils du jeu utilisent la même copie. Demande un détail de 2× ou plus."
+          }
+        }
+      }
+    },
     "Downloading %@" : {
       "localizations" : {
         "fr" : {
@@ -1457,16 +1467,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Activée"
-          }
-        }
-      }
-    },
-    "Once downloaded in the game: press Esc, then Mods. Needs 2× detail or more." : {
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Une fois téléchargés dans le jeu : appuyez sur Échap, puis ouvrez Mods. Demande un détail de 2× ou plus."
           }
         }
       }
