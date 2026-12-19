@@ -134,52 +134,6 @@ struct ScrollsWhenTall: ViewModifier {
     }
 }
 
-struct UpdateBanner: View {
-    @Environment(AppModel.self) private var model
-    let profile: Profile
-    let latest: UpdateCheck.Latest
-
-    var body: some View {
-        HStack(spacing: Space.md) {
-            Image(systemName: "arrow.triangle.2.circlepath")
-                .font(.title2)
-                .foregroundStyle(Palette.accentText)
-                .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: Space.xs) {
-                Text("\(profile.game.name) \(latest.version) is available")
-                    .font(.headline)
-                Text("Saves, settings and mods stay.")
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            Spacer(minLength: Space.lg)
-            Button("What's New") { model.showReleaseNotes = true }
-                .buttonStyle(.borderless)
-            Button("Update") { model.startInstall(profile.game, updating: profile) }
-                .disabled(model.install != nil)
-                .help("Update this profile to version \(latest.version)")
-        }
-        .padding(Space.lg)
-        .frame(maxWidth: 560)
-        .cardBackground(Radius.banner)
-    }
-}
-
-struct GameReleaseNotesSheet: View {
-    let game: Game
-    let notes: [UpdateCheck.Notes]
-
-    var body: some View {
-        WhatsNewSheet(
-            title: String(localized: "What's New in \(game.name)"),
-            versions: notes.map(\.versionChanges),
-            repo: game.upstream,
-            accentText: Palette.accentText
-        )
-    }
-}
-
 struct ProfileSummary: View {
     @Environment(AppModel.self) private var model
     let profile: Profile
@@ -210,7 +164,17 @@ struct ProfileSummary: View {
                     .foregroundStyle(.secondary)
             }
             if let latest = model.latestReleases[game], model.hasUpdate(for: profile), !model.isPlaying {
-                UpdateBanner(profile: profile, latest: latest)
+                EngineUpdateBanner(
+                    engine: profile.game.name,
+                    version: latest.version,
+                    installedVersion: profile.gameVersion,
+                    versions: latest.notes(since: profile.gameVersion),
+                    repo: game.upstream,
+                    disabledReason: model.install == nil ? nil : String(localized: "Wait for the install to finish"),
+                    accentText: Palette.accentText
+                ) {
+                    model.startInstall(profile.game, updating: profile)
+                }
             }
             playControls
             VStack(spacing: Space.sm) {
@@ -277,11 +241,6 @@ struct ProfileSummary: View {
         }
         .sheet(item: $model.logSheet) { item in
             GameLogSheet(log: item.log, profileName: item.profileName, parser: GameReport.parser)
-        }
-        .sheet(isPresented: $model.showReleaseNotes) {
-            if let latest = model.latestReleases[game] {
-                GameReleaseNotesSheet(game: game, notes: latest.notes(since: profile.gameVersion))
-            }
         }
     }
 

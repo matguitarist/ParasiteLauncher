@@ -201,7 +201,6 @@ final class AppModel {
     var latestReleases: [Game: UpdateCheck.Latest] = [:]
     var checkingGameUpdates = false
     var gameUpdateError: String?
-    var showReleaseNotes = false
 
     var dataMove: (done: Int64, total: Int64)?
     var dataMoveError: String?

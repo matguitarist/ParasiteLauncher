@@ -1,16 +1,6 @@
 {
   "sourceLanguage": "en",
   "strings": {
-    "%@ %@ is available": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ %2$@ est disponible"
-          }
-        }
-      }
-    },
     "%@ Help": {
       "localizations": {
         "fr": {
@@ -1961,16 +1951,6 @@
         }
       }
     },
-    "Saves, settings and mods stay.": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les sauvegardes, réglages et mods sont conservés."
-          }
-        }
-      }
-    },
     "Saves…": {
       "localizations": {
         "fr": {
@@ -2741,16 +2721,6 @@
         }
       }
     },
-    "Update this profile to version %@": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mettre ce profil à jour vers la version %@"
-          }
-        }
-      }
-    },
     "Updates": {
       "localizations": {
         "fr": {
@@ -2821,6 +2791,16 @@
         }
       }
     },
+    "Wait for the install to finish": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attendez la fin de l’installation"
+          }
+        }
+      }
+    },
     "Wait for the install to finish to move the data folder.": {
       "localizations": {
         "fr": {
@@ -2837,26 +2817,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tout ce que fait Parasite Launcher s’inscrit ici : installations, mises à jour, et chaque lancement ou arrêt du jeu."
-          }
-        }
-      }
-    },
-    "What's New": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nouveautés"
-          }
-        }
-      }
-    },
-    "What's New in %@": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nouveautés de %@"
           }
         }
       }

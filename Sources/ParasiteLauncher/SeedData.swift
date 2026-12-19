@@ -24,7 +24,7 @@ enum SeedData {
         let release = GameRelease(game: .parasiteEve2, version: "0.4.0", zipName: "Parasite-Eve-II-0.4.0-macos-arm64.zip",
                                   zipURL: Game.parasiteEve2.page, size: 15_688_176, sha256: "")
         model.latestReleases[.parasiteEve2] = UpdateCheck.Latest(release: release, notes: [
-            UpdateCheck.Notes(version: "0.4.0", published: nil, body: "- Sample note", page: nil),
+            VersionChanges(tag: "0.4.0", notes: "- Sample note"),
         ], checkedAt: .now)
         if let profile = model.profiles(of: .parasiteEve).first {
             let lang = LanguagePacks.folder(profile: profile.folder)
