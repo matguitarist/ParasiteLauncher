@@ -1,13 +1,13 @@
 {
-  "originHash" : "c8ce960d29da58b37a0de535457f61f382ce1b68d07f9ce056a9a4ab51fa2fc6",
+  "originHash" : "561ccd13a67a06eae646da2f2da6b1b324c3f5424ecb0cf9fb2c256e6c3f99e9",
   "pins" : [
     {
       "identity" : "appshellkit",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/matguitarist/AppShellKit",
       "state" : {
-        "revision" : "4ced20c31b0de6797d5c587539a8001011943186",
-        "version" : "0.4.0"
+        "revision" : "1b4dcd1cb148b47db57a4cf4171b7f2e3d5afe90",
+        "version" : "0.4.1"
       }
     },
     {
