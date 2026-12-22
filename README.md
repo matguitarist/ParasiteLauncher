@@ -1,11 +1,18 @@
 # Parasite Launcher
 
-[Français](README.fr.md)
+> [Version française](README.fr.md)
 
 A Mac launcher for **Parasite Eve** and **Parasite Eve II**. It installs the native ports by
 [khasinski](https://github.com/khasinski), keeps them up to date, and plays them from your own disc images.
 
+**[Download Parasite Launcher](https://github.com/matguitarist/ParasiteLauncher/releases/latest/download/ParasiteLauncher.dmg)** · macOS 26 or later, Apple silicon.
+
 **No game files are included.** You need your own discs.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/play-dark.webp">
+  <img src="docs/screenshots/play-light.webp" alt="Parasite Launcher Play page for Parasite Eve and Parasite Eve II">
+</picture>
 
 ## What it does
 
@@ -16,6 +23,11 @@ A Mac launcher for **Parasite Eve** and **Parasite Eve II**. It installs the nat
 - Sets picture detail, widescreen, smoothing, volume and more before you play.
 - Shows your controllers, and lets you choose the first game's controller buttons, with your pad's own names.
 - Turns on the first game's built-in mods and adds community translations.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/profiles-dark.webp">
+  <img src="docs/screenshots/profiles-light.webp" alt="Parasite Launcher Profiles view">
+</picture>
 
 ## What you need
 

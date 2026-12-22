@@ -1,11 +1,18 @@
 # Parasite Launcher
 
-[English](README.md)
+> [English version](README.md)
 
 Un lanceur Mac pour **Parasite Eve** et **Parasite Eve II**. Il installe les portages natifs de
 [khasinski](https://github.com/khasinski), les tient à jour et les lance avec vos propres images disque.
 
+**[Télécharger Parasite Launcher](https://github.com/matguitarist/ParasiteLauncher/releases/latest/download/ParasiteLauncher.dmg)** · macOS 26 ou plus récent, Apple Silicon.
+
 **Aucun fichier de jeu n’est inclus.** Il vous faut vos propres disques.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/play-dark.webp">
+  <img src="docs/screenshots/play-light.webp" alt="Page Jouer de Parasite Launcher pour Parasite Eve et Parasite Eve II">
+</picture>
 
 ## Ce qu’il fait
 
