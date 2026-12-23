@@ -16,6 +16,10 @@ struct ParasiteLauncherApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     @State private var model = AppModel(container: Store.makeContainer())
 
+    init() {
+        ThemeStore.configure(brand: AccentOption(id: "brand", name: "Ember", shades: .init(light: 0xFFB07A, base: 0xD9480F, deep: 0x9A3412)))
+    }
+
     var body: some Scene {
         Window("Parasite Launcher", id: "main") {
             ContentView()
