@@ -80,6 +80,7 @@ extension SelfTest {
             check("a file that isn't a disc is refused", refused && model.discs.isEmpty)
 
             await checkRealDiscs(model)
+            await checkSidebar(model: model)
         }
     }
 
