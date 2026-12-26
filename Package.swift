@@ -11,14 +11,14 @@ let package = Package(
         .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.5.1"),
         .package(url: "https://github.com/matguitarist/LogKit", from: "0.8.0"),
         .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.5.0"),
-        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.4.1"),
         .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.5.0"),
         .package(url: "https://github.com/matguitarist/FileKit", from: "0.5.0"),
         .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.4.1"),
         // Connected controllers, their buttons' names and icons.
         .package(url: "https://github.com/matguitarist/ControllerKit", from: "0.9.0"),
         // Game art thumbnails decoded off the main thread, preferring HEIC.
-        .package(url: "https://github.com/matguitarist/PictureKit", from: "0.5.0"),
+        .package(url: "https://github.com/matguitarist/PictureKit", from: "0.5.2"),
     ],
     targets: [
         // Reads CHD disc images. See Vendor/README.md.
